@@ -1,8 +1,6 @@
 """
-Stage 3 — predict.py
-─────────────────────
-Task: Run the pre-trained phoneme recogniser (facebook/wav2vec2-lv-60-espeak-cv-ft)
-      on every manifest produced by the add_noise stage.
+Task: Run the pre-trained phoneme recogniser
+      on every manifest produced by the add_noise stage
 
 The model:
   - Takes raw 16 kHz mono waveforms as input.
@@ -11,11 +9,10 @@ The model:
 Output: data/manifests/{lang}/pred_{tag}.jsonl
         (same records as input + field `hyp_phon` with the predicted phonemes)
 
-Usage:
-    python src/predict.py --lang en
+Usage: python src/predict.py --lang de
 """
 
-# ── Section 1: Imports & CLI ──────────────────────────────────────────────────
+# 1: Imports & CLI
 import argparse
 import json
 import os
@@ -30,7 +27,7 @@ import yaml
 from transformers import Wav2Vec2ForCTC, Wav2Vec2Processor
 
 
-# ── Section 2: Load model (once, shared across all manifests) ─────────────────
+# 2: Load model (once, shared across all manifests)
 
 def load_model(model_id: str, device: str):
     """Load processor and model from HuggingFace hub."""
@@ -42,7 +39,7 @@ def load_model(model_id: str, device: str):
     return processor, model
 
 
-# ── Section 3: Inference on a single waveform ─────────────────────────────────
+# 3: Inference on a single waveform
 
 def transcribe_wav(
     wav_path: str,
@@ -52,8 +49,8 @@ def transcribe_wav(
     device: str,
 ) -> str:
     """
-    Read a WAV file, run CTC decoding, return predicted phoneme string.
-    The model requires 16 kHz mono input — enforced here.
+    Read a WAV file, run CTC decoding, return predicted phoneme string
+    The model requires 16 kHz mono input — enforced here
     """
     signal, sr = sf.read(wav_path)
 
@@ -78,7 +75,7 @@ def transcribe_wav(
     return transcription.strip()
 
 
-# ── Section 4: Process one manifest ──────────────────────────────────────────
+# 4: Process one manifest
 
 def predict_manifest(
     manifest_path: Path,
@@ -126,7 +123,7 @@ def predict_manifest(
     print(f"[INFO] Predictions written → {out_path}")
 
 
-# ── Section 5: Main ───────────────────────────────────────────────────────────
+# 5: Main
 
 def parse_args():
     parser = argparse.ArgumentParser(description="Run phoneme ASR inference")

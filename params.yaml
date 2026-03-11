@@ -1,12 +1,13 @@
-# ─── Pipeline Parameters ────────────────────────────────────────────────────
-# To add a new language: add it to the 'languages' list.
-# No code changes are required.
+"""
+To add a new language: add it to the 'languages' list
+No code changes are required
+"""
 
 languages:
   - de
   - fr-fr
 
-# Signal-to-noise ratio levels (dB) — ~10 levels from very noisy to clean
+# Signal-to-noise ratio levels (dB) — 10 levels from very noisy to clean
 snr_levels: [-5, 0, 5, 10, 15, 20, 25, 30, 40, null]   # null = clean (no noise)
 
 # Reproducibility seed for noise generation

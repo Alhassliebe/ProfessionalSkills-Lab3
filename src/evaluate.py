@@ -1,6 +1,4 @@
 """
-Stage 4 — evaluate.py
-──────────────────────
 Task: Compute the Phoneme Error Rate (PER) for every prediction manifest.
 
 PER = (S + D + I) / N
@@ -15,11 +13,11 @@ Output: metrics/per_{lang}.json   (one file per language, created atomically)
         metrics/per_all.json      (combined, updated after each language)
 
 Usage:
-    python src/evaluate.py --lang en
+    python src/evaluate.py --lang de
     python src/evaluate.py          # all languages in params.yaml
 """
 
-# ── Section 1: Imports & CLI ──────────────────────────────────────────────────
+# 1: Imports & CLI
 import argparse
 import json
 import os
@@ -31,27 +29,27 @@ import numpy as np
 import yaml
 
 
-# ── Section 2: Phoneme tokenisation ──────────────────────────────────────────
+# 2: Phoneme tokenisation
 
 def tokenise(phon_str: str) -> list[str]:
     """
-    Split a phoneme string into a list of tokens.
+    Split a phoneme string into a list of tokens
 
     espeak-ng output separates phonemes with spaces:
       "pliːz kɔːl miː" → ["pliːz", "kɔːl", "miː"]
 
-    We split on whitespace to get one token per phoneme symbol.
+    We split on whitespace to get one token per phoneme symbol
     """
     return phon_str.strip().split()
 
 
-# ── Section 3: Edit distance (Wagner-Fischer) ─────────────────────────────────
+# 3: Edit distance (Wagner-Fischer)
 
 def edit_distance(ref: list, hyp: list) -> tuple[int, int, int, int]:
     """
-    Compute token-level edit distance.
-    Returns (distance, substitutions, deletions, insertions).
-    Uses standard dynamic programming (O(|ref| × |hyp|) time).
+    Compute token-level edit distance
+    Returns (distance, substitutions, deletions, insertions)
+    Uses standard dynamic programming (O(|ref| × |hyp|) time)
     """
     n, m = len(ref), len(hyp)
     # dp[i][j] = edit distance between ref[:i] and hyp[:j]
@@ -87,8 +85,8 @@ def edit_distance(ref: list, hyp: list) -> tuple[int, int, int, int]:
 
 def per(ref_phon: str, hyp_phon: str) -> float:
     """
-    Phoneme Error Rate for a single utterance.
-    Returns a float in [0, ∞) (can exceed 1.0 with many insertions).
+    Phoneme Error Rate for a single utterance
+    Returns a float in [0, ∞) (can exceed 1.0 with many insertions)
     """
     ref_tokens = tokenise(ref_phon)
     hyp_tokens = tokenise(hyp_phon)
@@ -98,12 +96,12 @@ def per(ref_phon: str, hyp_phon: str) -> float:
     return dist / len(ref_tokens)
 
 
-# ── Section 4: Evaluate one prediction manifest ───────────────────────────────
+# 4: Evaluate one prediction manifest
 
 def evaluate_manifest(manifest_path: Path) -> dict:
     """
-    Read a prediction manifest and compute corpus-level PER.
-    Returns a dict with per-utterance and aggregate stats.
+    Read a prediction manifest and compute corpus-level PER
+    Returns a dict with per-utterance and aggregate stats
     """
     total_dist = 0
     total_ref_len = 0
@@ -142,7 +140,7 @@ def evaluate_manifest(manifest_path: Path) -> dict:
     }
 
 
-# ── Section 5: Atomic JSON write ──────────────────────────────────────────────
+# 5: Atomic JSON write ──────────────────────────────────────────────
 
 def write_json_atomic(data: dict, out_path: Path) -> None:
     out_path.parent.mkdir(parents=True, exist_ok=True)
@@ -156,7 +154,7 @@ def write_json_atomic(data: dict, out_path: Path) -> None:
         raise
 
 
-# ── Section 6: Main ───────────────────────────────────────────────────────────
+# 6: Main
 
 def parse_args():
     parser = argparse.ArgumentParser(description="Evaluate PER for all prediction manifests")

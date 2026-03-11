@@ -1,15 +1,15 @@
-# ─── DVC Pipeline ─────────────────────────────────────────────────────────────
-# Each stage is declared with deps, params, outs, and metrics.
-# Run with: dvc repro
-#
-# To add a new language:
-#   1. Add it to params.yaml → languages list
-#   2. Place audio + transcripts in data/raw/{lang}/
-#   3. Run `dvc repro` — only new stages are executed.
+"""
+Run with: dvc repro
+
+To add a new language:
+1. Add it to the languages list in params.yaml
+2. Place audio + transcripts in data/raw/{lang}/
+3. Run `dvc repro` — only new stages are executed
+"""
 
 stages:
 
-  # ── Stage 1: Build clean manifest with phoneme references ──────────────────
+  # 1. Build clean manifest with phoneme references
   prepare:
     foreach: ${languages}
     do:
@@ -27,7 +27,7 @@ stages:
       outs:
         - data/manifests/${item}/clean.jsonl
 
-  # ── Stage 2: Generate noisy WAVs at all SNR levels ─────────────────────────
+  # 2. Generate noisy WAVs at all SNR levels
   add_noise:
     foreach: ${languages}
     do:
@@ -62,7 +62,7 @@ stages:
         - data/manifests/${item}/snr+0.jsonl:
             cache: false
 
-  # ── Stage 3: Run wav2vec2 phoneme recognition ──────────────────────────────
+  # 3. Run wav2vec2 phoneme recognition
   predict:
     foreach: ${languages}
     do:
@@ -89,7 +89,7 @@ stages:
         - data/manifests/${item}/pred_snr+30.jsonl
         - data/manifests/${item}/pred_snr+40.jsonl
 
-  # ── Stage 4: Compute PER metrics ───────────────────────────────────────────
+  # 4. Compute PER metrics
   evaluate:
     cmd: python src/evaluate.py --params params.yaml
     deps:
@@ -104,7 +104,7 @@ stages:
       - metrics/per_all.json:
           cache: false
 
-  # ── Stage 5: Plot PER vs SNR ────────────────────────────────────────────────
+  # 5. Plot PER vs SNR
   plot:
     cmd: python src/plot.py --params params.yaml
     deps:

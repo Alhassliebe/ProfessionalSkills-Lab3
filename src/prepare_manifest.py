@@ -1,6 +1,4 @@
 """
-Stage 1 — prepare_manifest.py
-─────────────────────────────
 Task: Build the initial clean manifest for one language.
 
 The script scans `data/raw/{lang}/wavs/` for .wav files, pairs them with
@@ -9,11 +7,10 @@ transcripts from `data/raw/{lang}/transcripts.tsv`, computes audio metadata
 
 Output: data/manifests/{lang}/clean.jsonl  (created atomically)
 
-Usage:
-    python src/prepare_manifest.py --lang en
+Usage: python src/prepare_manifest.py --lang de
 """
 
-# ── Section 1: Imports & CLI ──────────────────────────────────────────────────
+# 1: Imports & CLI
 import argparse
 import hashlib
 import json
@@ -29,10 +26,10 @@ from phonemizer import phonemize
 from phonemizer.backend import EspeakBackend
 
 
-# ── Section 2: Helper utilities ───────────────────────────────────────────────
+# 2: Helper utilities
 
 def md5_file(path: str) -> str:
-    """Compute MD5 checksum of a file for traceability."""
+    """Compute MD5 checksum of a file for traceability"""
     h = hashlib.md5()
     with open(path, "rb") as f:
         for chunk in iter(lambda: f.read(65536), b""):
@@ -41,7 +38,7 @@ def md5_file(path: str) -> str:
 
 
 def audio_metadata(wav_path: str, target_sr: int) -> dict:
-    """Read audio metadata; raise if sample rate doesn't match target."""
+    """Read audio metadata; raise if sample rate doesn't match target"""
     signal, sr = sf.read(wav_path)
     if sr != target_sr:
         raise ValueError(f"{wav_path}: expected {target_sr} Hz, got {sr} Hz")
@@ -52,7 +49,7 @@ def audio_metadata(wav_path: str, target_sr: int) -> dict:
 
 
 def phonemise_text(text: str, lang: str, backend: str = "espeak-ng") -> str:
-    """Convert a text string to a phoneme sequence using espeak-ng."""
+    """Convert a text string to a phoneme sequence using espeak"""
     phon = phonemize(
         text,
         backend=backend,
@@ -63,13 +60,13 @@ def phonemise_text(text: str, lang: str, backend: str = "espeak-ng") -> str:
     return phon.strip()
 
 
-# ── Section 3: Load transcripts ───────────────────────────────────────────────
+# 3: Load transcripts
 
 def load_transcripts(raw_dir: Path, lang: str) -> dict[str, str]:
     """
-    Load transcripts from `data/raw/{lang}/transcripts.tsv`.
+    Load transcripts from `data/raw/{lang}/transcripts.tsv`
     Format: <stem>\\t<text>
-    Falls back to Common Voice `validated.tsv` if present.
+    Falls back to Common Voice `validated.tsv` if present
     """
     tsv = raw_dir / lang / "transcripts.tsv"
     cv_tsv = raw_dir / lang / "validated.tsv"
@@ -104,19 +101,18 @@ def load_transcripts(raw_dir: Path, lang: str) -> dict[str, str]:
         )
 
 
-# ── Section 4: Build manifest ─────────────────────────────────────────────────
+# 4: Build manifest
 
 def build_manifest(lang: str, params: dict) -> list[dict]:
     """
-    Scan WAV directory, pair with transcripts, compute metadata,
-    and phonemise each utterance.
-    Returns a list of manifest records (dicts).
+    Scan WAV directory, pair with transcripts, compute metadata and phonemise each utterance
+    Returns a list of manifest records (dicts)
     """
     raw_dir = Path(params["raw_dir"])
     wav_dir = raw_dir / lang / "wavs"
     target_sr = params["target_sr"]
     max_utt = params.get("max_utterances")
-    backend = params.get("espeak_backend", "espeak-ng")
+    backend = params.get("espeak_backend", "espeak")
 
     if not wav_dir.exists():
         raise FileNotFoundError(f"WAV directory not found: {wav_dir}")
@@ -171,12 +167,12 @@ def build_manifest(lang: str, params: dict) -> list[dict]:
     return records
 
 
-# ── Section 5: Atomic manifest write ─────────────────────────────────────────
+# 5: Atomic manifest write
 
 def write_manifest_atomic(records: list[dict], out_path: Path) -> None:
     """
-    Write manifest to a temporary file, then rename atomically.
-    This guarantees that a manifest either exists completely or not at all.
+    Write manifest to a temporary file, then rename atomically
+    This guarantees that a manifest either exists completely or not at all
     """
     out_path.parent.mkdir(parents=True, exist_ok=True)
 
@@ -194,7 +190,7 @@ def write_manifest_atomic(records: list[dict], out_path: Path) -> None:
     print(f"[INFO] Manifest written → {out_path}")
 
 
-# ── Section 6: Main ───────────────────────────────────────────────────────────
+# 6: Main
 
 def parse_args():
     parser = argparse.ArgumentParser(description="Prepare clean manifest for one language")

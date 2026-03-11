@@ -1,13 +1,11 @@
 """
-download_data.py
-────────────────
 Download Multilingual LibriSpeech (MLS) from HuggingFace.
 Dataset : facebook/multilingual_librispeech
 Available languages : fr, de, nl, es, it, pt, pl
 
 Usage:
     python download_data.py
-    python download_data.py --langs fr de --max 50
+    python download_data.py --langs fr-fr de --max 50
 """
 
 import argparse, io, os, re, sys

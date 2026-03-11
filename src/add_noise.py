@@ -1,21 +1,18 @@
 """
-Stage 2 — add_noise.py
-──────────────────────
 Task: Create noisy versions of all utterances in a clean manifest
-      at every SNR level defined in params.yaml.
+      at every SNR level defined in params.yaml
 
 For each SNR level the script:
-  1. Reads the clean manifest.
-  2. Generates a noisy WAV file for each utterance (reproducible via fixed seed).
-  3. Writes a new manifest pointing to the noisy WAVs.
+  1. Reads the clean manifest
+  2. Generates a noisy WAV file for each utterance (reproducible via fixed seed)
+  3. Writes a new manifest pointing to the noisy WAVs
 
-All noisy manifests are written atomically.
+All noisy manifests are written atomically
 
-Usage:
-    python src/add_noise.py --lang en
+Usage: python src/add_noise.py --lang de
 """
 
-# ── Section 1: Imports & CLI ──────────────────────────────────────────────────
+# 1. Imports & CLI
 import argparse
 import json
 import os
@@ -28,7 +25,7 @@ import soundfile as sf
 import yaml
 
 
-# ── Section 2: Core signal-processing functions (from assignment) ─────────────
+# 2. Core signal-processing functions (from assignment)
 # Deliberately split into pure function + I/O wrapper for testability.
 
 def add_noise(
@@ -37,8 +34,8 @@ def add_noise(
     rng: np.random.Generator,
 ) -> np.ndarray:
     """
-    Pure function: add white Gaussian noise to `signal` at `snr_db` dB SNR.
-    Uses an explicit RNG for reproducibility.
+    Pure function: add white Gaussian noise to `signal` at `snr_db` dB SNR
+    Uses an explicit RNG for reproducibility
     """
     signal_power = np.mean(signal ** 2)
     snr_linear = 10 ** (snr_db / 10)
@@ -53,7 +50,7 @@ def add_noise_to_file(
     snr_db: float,
     seed: int | None = None,
 ) -> None:
-    """I/O wrapper: read, add noise, write. Only mono audio supported."""
+    """I/O wrapper: read, add noise, write. Only mono audio supported"""
     signal, sr = sf.read(input_wav)
     if signal.ndim != 1:
         raise ValueError("Only mono audio is supported")
@@ -62,10 +59,10 @@ def add_noise_to_file(
     sf.write(output_wav, noisy_signal, sr)
 
 
-# ── Section 3: Load / iterate manifest ───────────────────────────────────────
+# 3. Load / iterate manifest
 
 def iter_manifest(manifest_path: str):
-    """Yield parsed records from a .jsonl manifest (one JSON object per line)."""
+    """Yield parsed records from a .jsonl manifest (one JSON object per line)"""
     with open(manifest_path, encoding="utf-8") as f:
         for line in f:
             line = line.strip()
@@ -73,7 +70,7 @@ def iter_manifest(manifest_path: str):
                 yield json.loads(line)
 
 
-# ── Section 4: Process one SNR level ─────────────────────────────────────────
+# 4. Process one SNR level
 
 def process_snr(
     records: list[dict],
@@ -85,9 +82,9 @@ def process_snr(
 ) -> None:
     """
     For a given SNR level:
-      - If snr_db is None → copy clean manifest as-is (no noise added).
-      - Otherwise → generate noisy WAVs and write a new manifest.
-    Both outputs are created atomically.
+      - If snr_db is None -- copy clean manifest as-is (no noise added)
+      - Otherwise -- generate noisy WAVs and write a new manifest
+    Both outputs are created atomically
     """
     tag = "clean" if snr_db is None else f"snr{int(snr_db):+d}"
     out_manifest = manifest_dir / lang / f"{tag}.jsonl"
@@ -119,7 +116,7 @@ def process_snr(
     print(f"[INFO] SNR={snr_db:+.0f} dB → {out_manifest}")
 
 
-# ── Section 5: Atomic manifest write ─────────────────────────────────────────
+# 5. Atomic manifest write
 
 def _write_atomic(records: list[dict], out_path: Path) -> None:
     """Write JSONL manifest atomically (temp file → rename)."""
@@ -135,7 +132,7 @@ def _write_atomic(records: list[dict], out_path: Path) -> None:
         raise
 
 
-# ── Section 6: Main ───────────────────────────────────────────────────────────
+# 6. Main
 
 def parse_args():
     parser = argparse.ArgumentParser(description="Add noise at multiple SNR levels")

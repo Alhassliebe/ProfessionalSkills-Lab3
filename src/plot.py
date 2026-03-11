@@ -1,17 +1,14 @@
 """
-Stage 5 — plot.py
-──────────────────
 Task: Plot PER as a function of SNR for each language and the cross-language mean.
 
 Produces:
   - figures/per_vs_snr_{lang}.png  — one curve per language
   - figures/per_vs_snr_all.png     — all languages + cross-language mean
 
-Usage:
-    python src/plot.py
+Usage: python src/plot.py
 """
 
-# ── Section 1: Imports & CLI ──────────────────────────────────────────────────
+# 1: Imports & CLI
 import argparse
 import json
 from pathlib import Path
@@ -23,19 +20,18 @@ import numpy as np
 import yaml
 
 
-# ── Section 2: Load metrics ───────────────────────────────────────────────────
+# 2. Load metrics
 
 def load_all_metrics(metrics_path: Path) -> dict:
-    """Load combined metrics from metrics/per_all.json."""
+    """Load combined metrics from metrics/per_all.json"""
     with open(metrics_path, encoding="utf-8") as f:
         return json.load(f)
 
 
 def extract_curve(lang_results: dict) -> tuple[list, list]:
     """
-    Extract (snr_values, per_values) for one language.
-    The 'clean' tag is represented as snr=None and placed at the right end
-    of the x-axis for visual clarity.
+    Extract (snr_values, per_values) for one language
+    The 'clean' tag is represented as snr=None and placed at the right end of the x-axis for visual clarity
     """
     points = []
     for tag, info in lang_results.items():
@@ -55,17 +51,17 @@ def extract_curve(lang_results: dict) -> tuple[list, list]:
     return snrs, pers
 
 
-# ── Section 3: Plot helpers ───────────────────────────────────────────────────
+# 3. Plot helpers
 
 def _snr_ticks(snrs: list[float]) -> tuple[list, list]:
-    """Return (positions, labels) for x-axis ticks. inf → 'clean'."""
+    """Return (positions, labels) for x-axis ticks. inf → 'clean'"""
     labels = ["clean" if s == float("inf") else str(int(s)) for s in snrs]
     positions = list(range(len(snrs)))
     return positions, labels
 
 
 def plot_language(lang: str, snrs: list, pers: list, out_path: Path) -> None:
-    """Plot and save a single-language PER vs SNR figure."""
+    """Plot and save a single-language PER vs SNR figure"""
     fig, ax = plt.subplots(figsize=(8, 5))
     positions, labels = _snr_ticks(snrs)
 
@@ -88,7 +84,7 @@ def plot_language(lang: str, snrs: list, pers: list, out_path: Path) -> None:
 
 def plot_all(lang_curves: dict[str, tuple], out_path: Path) -> None:
     """
-    Plot all languages on one figure plus cross-language mean curve.
+    Plot all languages on one figure plus cross-language mean curve
     lang_curves: {lang: (snrs, pers)}
     """
     colors = plt.cm.tab10.colors
@@ -131,7 +127,7 @@ def plot_all(lang_curves: dict[str, tuple], out_path: Path) -> None:
     print(f"[INFO] Figure saved → {out_path}")
 
 
-# ── Section 4: Main ───────────────────────────────────────────────────────────
+# 4. Main
 
 def parse_args():
     parser = argparse.ArgumentParser(description="Plot PER vs SNR")

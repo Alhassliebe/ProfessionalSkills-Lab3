@@ -1,7 +1,6 @@
 """
 tests/test_pipeline.py
-──────────────────────
-Unit tests for the core pure functions used in the pipeline.
+Unit tests for the core pure functions used in the pipeline
 Run with:  pytest tests/ -v
 """
 
@@ -23,21 +22,19 @@ from add_noise import add_noise, add_noise_to_file
 from evaluate import edit_distance, per, tokenise
 
 
-# ─────────────────────────────────────────────────────────────────────────────
-# Section 1: Test add_noise (pure function)
-# ─────────────────────────────────────────────────────────────────────────────
+# 1. Test add_noise (pure function)
 
 class TestAddNoise:
 
     def test_output_shape_matches_input(self):
-        """Noisy signal must have the same shape as the input."""
+        """Noisy signal must have the same shape as the input"""
         signal = np.ones(1000)
         rng = np.random.default_rng(0)
         noisy = add_noise(signal, snr_db=10.0, rng=rng)
         assert noisy.shape == signal.shape
 
     def test_snr_is_approximately_correct(self):
-        """Measured SNR should be within ±1 dB of the requested SNR."""
+        """Measured SNR should be within +-1 dB of the requested SNR"""
         rng = np.random.default_rng(42)
         signal = np.random.default_rng(99).normal(size=100_000)
         target_snr = 10.0
@@ -51,7 +48,7 @@ class TestAddNoise:
         )
 
     def test_reproducibility_with_same_seed(self):
-        """Same seed → identical noisy outputs."""
+        """Same seed -- identical noisy outputs"""
         signal = np.ones(500)
         rng1 = np.random.default_rng(7)
         rng2 = np.random.default_rng(7)
@@ -68,7 +65,7 @@ class TestAddNoise:
         assert not np.allclose(out1, out2)
 
     def test_add_noise_to_file(self):
-        """add_noise_to_file should write a valid WAV and change the signal."""
+        """add_noise_to_file should write a valid WAV and change the signal"""
         signal = np.sin(np.linspace(0, 2 * np.pi, 16000))
         with tempfile.TemporaryDirectory() as tmpdir:
             in_wav = os.path.join(tmpdir, "in.wav")
@@ -81,7 +78,7 @@ class TestAddNoise:
             assert not np.allclose(noisy, signal)
 
     def test_multichannel_raises(self):
-        """Stereo input should raise ValueError."""
+        """Stereo input should raise ValueError"""
         with tempfile.TemporaryDirectory() as tmpdir:
             stereo = np.random.randn(1000, 2).astype(np.float32)
             path = os.path.join(tmpdir, "stereo.wav")
@@ -90,9 +87,7 @@ class TestAddNoise:
                 add_noise_to_file(path, "/dev/null", snr_db=10.0)
 
 
-# ─────────────────────────────────────────────────────────────────────────────
-# Section 2: Test edit distance & PER
-# ─────────────────────────────────────────────────────────────────────────────
+# 2. Test edit distance & PER
 
 class TestEditDistance:
 
@@ -144,9 +139,7 @@ class TestPER:
         assert tokenise("") == []
 
 
-# ─────────────────────────────────────────────────────────────────────────────
-# Section 3: Test atomic manifest write
-# ─────────────────────────────────────────────────────────────────────────────
+# 3. Test atomic manifest write
 
 class TestAtomicManifest:
 
