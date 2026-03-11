@@ -1,0 +1,33 @@
+# ─── Pipeline Parameters ────────────────────────────────────────────────────
+# To add a new language: add it to the 'languages' list.
+# No code changes are required.
+
+languages:
+  - de
+  - fr-fr
+
+# Signal-to-noise ratio levels (dB) — ~10 levels from very noisy to clean
+snr_levels: [-5, 0, 5, 10, 15, 20, 25, 30, 40, null]   # null = clean (no noise)
+
+# Reproducibility seed for noise generation
+noise_seed: 42
+
+# Wav2Vec2 model for phoneme recognition
+model_id: facebook/wav2vec2-lv-60-espeak-cv-ft
+
+# Audio target sample rate (required by the model)
+target_sr: 16000
+
+# espeak backend for phonemizer
+espeak_backend: espeak
+
+# Maximum utterances per language (null = all)
+max_utterances: 50
+
+# Paths
+data_dir: data
+raw_dir: data/raw
+manifest_dir: data/manifests
+noisy_dir: data/noisy
+metrics_dir: metrics
+figures_dir: figures

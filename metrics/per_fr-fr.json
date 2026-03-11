@@ -1,0 +1,4622 @@
+{
+  "clean": {
+    "snr_db": null,
+    "per": 3.1585,
+    "details": {
+      "corpus_per": 3.1585,
+      "total_distance": 4962,
+      "total_ref_tokens": 1571,
+      "n_utterances": 50,
+      "per_utterance": [
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00000",
+          "snr_db": null,
+          "per": 2.7931,
+          "S": 25,
+          "D": 0,
+          "I": 56,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00001",
+          "snr_db": null,
+          "per": 2.7917,
+          "S": 20,
+          "D": 0,
+          "I": 47,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00002",
+          "snr_db": null,
+          "per": 3.95,
+          "S": 19,
+          "D": 0,
+          "I": 60,
+          "N": 20
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00003",
+          "snr_db": null,
+          "per": 3.5897,
+          "S": 36,
+          "D": 0,
+          "I": 104,
+          "N": 39
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00004",
+          "snr_db": null,
+          "per": 3.2162,
+          "S": 34,
+          "D": 0,
+          "I": 85,
+          "N": 37
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00005",
+          "snr_db": null,
+          "per": 2.8718,
+          "S": 36,
+          "D": 0,
+          "I": 76,
+          "N": 39
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00006",
+          "snr_db": null,
+          "per": 3.0645,
+          "S": 28,
+          "D": 0,
+          "I": 67,
+          "N": 31
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00007",
+          "snr_db": null,
+          "per": 2.7714,
+          "S": 31,
+          "D": 0,
+          "I": 66,
+          "N": 35
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00008",
+          "snr_db": null,
+          "per": 3.6316,
+          "S": 17,
+          "D": 0,
+          "I": 52,
+          "N": 19
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00009",
+          "snr_db": null,
+          "per": 3.3793,
+          "S": 27,
+          "D": 0,
+          "I": 71,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00010",
+          "snr_db": null,
+          "per": 3.1905,
+          "S": 38,
+          "D": 0,
+          "I": 96,
+          "N": 42
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00011",
+          "snr_db": null,
+          "per": 3.2353,
+          "S": 32,
+          "D": 0,
+          "I": 78,
+          "N": 34
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00012",
+          "snr_db": null,
+          "per": 2.7143,
+          "S": 37,
+          "D": 0,
+          "I": 77,
+          "N": 42
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00013",
+          "snr_db": null,
+          "per": 3.7333,
+          "S": 14,
+          "D": 0,
+          "I": 42,
+          "N": 15
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00014",
+          "snr_db": null,
+          "per": 4.0455,
+          "S": 20,
+          "D": 0,
+          "I": 69,
+          "N": 22
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00015",
+          "snr_db": null,
+          "per": 3.2647,
+          "S": 32,
+          "D": 0,
+          "I": 79,
+          "N": 34
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00016",
+          "snr_db": null,
+          "per": 3.2045,
+          "S": 43,
+          "D": 0,
+          "I": 98,
+          "N": 44
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00017",
+          "snr_db": null,
+          "per": 3.1163,
+          "S": 38,
+          "D": 0,
+          "I": 96,
+          "N": 43
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00018",
+          "snr_db": null,
+          "per": 2.4231,
+          "S": 23,
+          "D": 0,
+          "I": 40,
+          "N": 26
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00019",
+          "snr_db": null,
+          "per": 3.8235,
+          "S": 16,
+          "D": 0,
+          "I": 49,
+          "N": 17
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00020",
+          "snr_db": null,
+          "per": 2.8837,
+          "S": 38,
+          "D": 0,
+          "I": 86,
+          "N": 43
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00021",
+          "snr_db": null,
+          "per": 2.8478,
+          "S": 43,
+          "D": 0,
+          "I": 88,
+          "N": 46
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00022",
+          "snr_db": null,
+          "per": 2.8049,
+          "S": 38,
+          "D": 0,
+          "I": 77,
+          "N": 41
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00023",
+          "snr_db": null,
+          "per": 2.9655,
+          "S": 26,
+          "D": 0,
+          "I": 60,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00024",
+          "snr_db": null,
+          "per": 2.6786,
+          "S": 26,
+          "D": 0,
+          "I": 49,
+          "N": 28
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00025",
+          "snr_db": null,
+          "per": 3.2692,
+          "S": 23,
+          "D": 0,
+          "I": 62,
+          "N": 26
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00026",
+          "snr_db": null,
+          "per": 3.0,
+          "S": 41,
+          "D": 0,
+          "I": 91,
+          "N": 44
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00027",
+          "snr_db": null,
+          "per": 2.6042,
+          "S": 43,
+          "D": 0,
+          "I": 82,
+          "N": 48
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00028",
+          "snr_db": null,
+          "per": 3.2857,
+          "S": 24,
+          "D": 0,
+          "I": 68,
+          "N": 28
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00029",
+          "snr_db": null,
+          "per": 3.2381,
+          "S": 19,
+          "D": 0,
+          "I": 49,
+          "N": 21
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00030",
+          "snr_db": null,
+          "per": 3.6667,
+          "S": 21,
+          "D": 0,
+          "I": 67,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00031",
+          "snr_db": null,
+          "per": 3.069,
+          "S": 25,
+          "D": 0,
+          "I": 64,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00032",
+          "snr_db": null,
+          "per": 3.25,
+          "S": 22,
+          "D": 0,
+          "I": 56,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00033",
+          "snr_db": null,
+          "per": 3.1429,
+          "S": 19,
+          "D": 0,
+          "I": 47,
+          "N": 21
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00034",
+          "snr_db": null,
+          "per": 2.8889,
+          "S": 25,
+          "D": 0,
+          "I": 53,
+          "N": 27
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00035",
+          "snr_db": null,
+          "per": 3.4,
+          "S": 24,
+          "D": 0,
+          "I": 61,
+          "N": 25
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00036",
+          "snr_db": null,
+          "per": 3.7143,
+          "S": 27,
+          "D": 0,
+          "I": 77,
+          "N": 28
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00037",
+          "snr_db": null,
+          "per": 3.2,
+          "S": 41,
+          "D": 0,
+          "I": 103,
+          "N": 45
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00038",
+          "snr_db": null,
+          "per": 3.2368,
+          "S": 35,
+          "D": 0,
+          "I": 88,
+          "N": 38
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00039",
+          "snr_db": null,
+          "per": 2.7576,
+          "S": 24,
+          "D": 0,
+          "I": 67,
+          "N": 33
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00040",
+          "snr_db": null,
+          "per": 3.1739,
+          "S": 20,
+          "D": 0,
+          "I": 53,
+          "N": 23
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00041",
+          "snr_db": null,
+          "per": 3.1957,
+          "S": 39,
+          "D": 0,
+          "I": 108,
+          "N": 46
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00042",
+          "snr_db": null,
+          "per": 3.5517,
+          "S": 28,
+          "D": 0,
+          "I": 75,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00043",
+          "snr_db": null,
+          "per": 3.1429,
+          "S": 46,
+          "D": 0,
+          "I": 108,
+          "N": 49
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00044",
+          "snr_db": null,
+          "per": 3.0833,
+          "S": 21,
+          "D": 0,
+          "I": 53,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00045",
+          "snr_db": null,
+          "per": 3.2,
+          "S": 28,
+          "D": 0,
+          "I": 68,
+          "N": 30
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00046",
+          "snr_db": null,
+          "per": 3.3548,
+          "S": 29,
+          "D": 0,
+          "I": 75,
+          "N": 31
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00047",
+          "snr_db": null,
+          "per": 4.4286,
+          "S": 13,
+          "D": 0,
+          "I": 49,
+          "N": 14
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00048",
+          "snr_db": null,
+          "per": 3.32,
+          "S": 22,
+          "D": 0,
+          "I": 61,
+          "N": 25
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00049",
+          "snr_db": null,
+          "per": 3.6452,
+          "S": 31,
+          "D": 0,
+          "I": 82,
+          "N": 31
+        }
+      ]
+    }
+  },
+  "snr-5": {
+    "snr_db": -5,
+    "per": 1.1515,
+    "details": {
+      "corpus_per": 1.1515,
+      "total_distance": 1809,
+      "total_ref_tokens": 1571,
+      "n_utterances": 50,
+      "per_utterance": [
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00000",
+          "snr_db": -5,
+          "per": 1.0,
+          "S": 19,
+          "D": 10,
+          "I": 0,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00001",
+          "snr_db": -5,
+          "per": 1.4583,
+          "S": 24,
+          "D": 0,
+          "I": 11,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00002",
+          "snr_db": -5,
+          "per": 2.05,
+          "S": 20,
+          "D": 0,
+          "I": 21,
+          "N": 20
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00003",
+          "snr_db": -5,
+          "per": 1.0,
+          "S": 30,
+          "D": 9,
+          "I": 0,
+          "N": 39
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00004",
+          "snr_db": -5,
+          "per": 1.1892,
+          "S": 37,
+          "D": 0,
+          "I": 7,
+          "N": 37
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00005",
+          "snr_db": -5,
+          "per": 1.0,
+          "S": 31,
+          "D": 8,
+          "I": 0,
+          "N": 39
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00006",
+          "snr_db": -5,
+          "per": 1.0,
+          "S": 26,
+          "D": 5,
+          "I": 0,
+          "N": 31
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00007",
+          "snr_db": -5,
+          "per": 1.3429,
+          "S": 35,
+          "D": 0,
+          "I": 12,
+          "N": 35
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00008",
+          "snr_db": -5,
+          "per": 2.1579,
+          "S": 19,
+          "D": 0,
+          "I": 22,
+          "N": 19
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00009",
+          "snr_db": -5,
+          "per": 1.3103,
+          "S": 29,
+          "D": 0,
+          "I": 9,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00010",
+          "snr_db": -5,
+          "per": 1.0238,
+          "S": 42,
+          "D": 0,
+          "I": 1,
+          "N": 42
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00011",
+          "snr_db": -5,
+          "per": 1.0,
+          "S": 34,
+          "D": 0,
+          "I": 0,
+          "N": 34
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00012",
+          "snr_db": -5,
+          "per": 1.0,
+          "S": 27,
+          "D": 15,
+          "I": 0,
+          "N": 42
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00013",
+          "snr_db": -5,
+          "per": 1.4667,
+          "S": 15,
+          "D": 0,
+          "I": 7,
+          "N": 15
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00014",
+          "snr_db": -5,
+          "per": 1.0,
+          "S": 22,
+          "D": 0,
+          "I": 0,
+          "N": 22
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00015",
+          "snr_db": -5,
+          "per": 1.0,
+          "S": 22,
+          "D": 12,
+          "I": 0,
+          "N": 34
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00016",
+          "snr_db": -5,
+          "per": 1.0,
+          "S": 27,
+          "D": 17,
+          "I": 0,
+          "N": 44
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00017",
+          "snr_db": -5,
+          "per": 1.0,
+          "S": 42,
+          "D": 1,
+          "I": 0,
+          "N": 43
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00018",
+          "snr_db": -5,
+          "per": 1.0,
+          "S": 19,
+          "D": 7,
+          "I": 0,
+          "N": 26
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00019",
+          "snr_db": -5,
+          "per": 2.1765,
+          "S": 17,
+          "D": 0,
+          "I": 20,
+          "N": 17
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00020",
+          "snr_db": -5,
+          "per": 1.0,
+          "S": 40,
+          "D": 3,
+          "I": 0,
+          "N": 43
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00021",
+          "snr_db": -5,
+          "per": 1.0,
+          "S": 18,
+          "D": 28,
+          "I": 0,
+          "N": 46
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00022",
+          "snr_db": -5,
+          "per": 1.0,
+          "S": 23,
+          "D": 18,
+          "I": 0,
+          "N": 41
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00023",
+          "snr_db": -5,
+          "per": 1.0,
+          "S": 21,
+          "D": 8,
+          "I": 0,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00024",
+          "snr_db": -5,
+          "per": 1.0,
+          "S": 18,
+          "D": 10,
+          "I": 0,
+          "N": 28
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00025",
+          "snr_db": -5,
+          "per": 1.0385,
+          "S": 26,
+          "D": 0,
+          "I": 1,
+          "N": 26
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00026",
+          "snr_db": -5,
+          "per": 1.0,
+          "S": 40,
+          "D": 4,
+          "I": 0,
+          "N": 44
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00027",
+          "snr_db": -5,
+          "per": 1.5833,
+          "S": 48,
+          "D": 0,
+          "I": 28,
+          "N": 48
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00028",
+          "snr_db": -5,
+          "per": 1.0,
+          "S": 16,
+          "D": 12,
+          "I": 0,
+          "N": 28
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00029",
+          "snr_db": -5,
+          "per": 1.0,
+          "S": 14,
+          "D": 7,
+          "I": 0,
+          "N": 21
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00030",
+          "snr_db": -5,
+          "per": 1.4583,
+          "S": 24,
+          "D": 0,
+          "I": 11,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00031",
+          "snr_db": -5,
+          "per": 1.3793,
+          "S": 29,
+          "D": 0,
+          "I": 11,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00032",
+          "snr_db": -5,
+          "per": 1.5833,
+          "S": 24,
+          "D": 0,
+          "I": 14,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00033",
+          "snr_db": -5,
+          "per": 1.0,
+          "S": 15,
+          "D": 6,
+          "I": 0,
+          "N": 21
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00034",
+          "snr_db": -5,
+          "per": 1.0741,
+          "S": 27,
+          "D": 0,
+          "I": 2,
+          "N": 27
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00035",
+          "snr_db": -5,
+          "per": 1.04,
+          "S": 25,
+          "D": 0,
+          "I": 1,
+          "N": 25
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00036",
+          "snr_db": -5,
+          "per": 1.5,
+          "S": 28,
+          "D": 0,
+          "I": 14,
+          "N": 28
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00037",
+          "snr_db": -5,
+          "per": 1.0,
+          "S": 41,
+          "D": 4,
+          "I": 0,
+          "N": 45
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00038",
+          "snr_db": -5,
+          "per": 1.0,
+          "S": 27,
+          "D": 11,
+          "I": 0,
+          "N": 38
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00039",
+          "snr_db": -5,
+          "per": 1.0,
+          "S": 30,
+          "D": 3,
+          "I": 0,
+          "N": 33
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00040",
+          "snr_db": -5,
+          "per": 1.087,
+          "S": 23,
+          "D": 0,
+          "I": 2,
+          "N": 23
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00041",
+          "snr_db": -5,
+          "per": 1.0,
+          "S": 30,
+          "D": 16,
+          "I": 0,
+          "N": 46
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00042",
+          "snr_db": -5,
+          "per": 1.0,
+          "S": 23,
+          "D": 6,
+          "I": 0,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00043",
+          "snr_db": -5,
+          "per": 1.0,
+          "S": 24,
+          "D": 25,
+          "I": 0,
+          "N": 49
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00044",
+          "snr_db": -5,
+          "per": 1.0,
+          "S": 12,
+          "D": 12,
+          "I": 0,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00045",
+          "snr_db": -5,
+          "per": 1.5333,
+          "S": 30,
+          "D": 0,
+          "I": 16,
+          "N": 30
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00046",
+          "snr_db": -5,
+          "per": 0.9677,
+          "S": 27,
+          "D": 3,
+          "I": 0,
+          "N": 31
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00047",
+          "snr_db": -5,
+          "per": 2.3571,
+          "S": 14,
+          "D": 0,
+          "I": 19,
+          "N": 14
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00048",
+          "snr_db": -5,
+          "per": 1.0,
+          "S": 25,
+          "D": 0,
+          "I": 0,
+          "N": 25
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00049",
+          "snr_db": -5,
+          "per": 1.3226,
+          "S": 31,
+          "D": 0,
+          "I": 10,
+          "N": 31
+        }
+      ]
+    }
+  },
+  "snr+0": {
+    "snr_db": 0,
+    "per": 2.112,
+    "details": {
+      "corpus_per": 2.112,
+      "total_distance": 3318,
+      "total_ref_tokens": 1571,
+      "n_utterances": 50,
+      "per_utterance": [
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00000",
+          "snr_db": 0,
+          "per": 1.8276,
+          "S": 25,
+          "D": 0,
+          "I": 28,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00001",
+          "snr_db": 0,
+          "per": 2.0,
+          "S": 21,
+          "D": 0,
+          "I": 27,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00002",
+          "snr_db": 0,
+          "per": 2.7,
+          "S": 20,
+          "D": 0,
+          "I": 34,
+          "N": 20
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00003",
+          "snr_db": 0,
+          "per": 1.6923,
+          "S": 39,
+          "D": 0,
+          "I": 27,
+          "N": 39
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00004",
+          "snr_db": 0,
+          "per": 2.4324,
+          "S": 37,
+          "D": 0,
+          "I": 53,
+          "N": 37
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00005",
+          "snr_db": 0,
+          "per": 1.9744,
+          "S": 39,
+          "D": 0,
+          "I": 38,
+          "N": 39
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00006",
+          "snr_db": 0,
+          "per": 2.0323,
+          "S": 31,
+          "D": 0,
+          "I": 32,
+          "N": 31
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00007",
+          "snr_db": 0,
+          "per": 1.9429,
+          "S": 35,
+          "D": 0,
+          "I": 33,
+          "N": 35
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00008",
+          "snr_db": 0,
+          "per": 2.9474,
+          "S": 19,
+          "D": 0,
+          "I": 37,
+          "N": 19
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00009",
+          "snr_db": 0,
+          "per": 2.5172,
+          "S": 29,
+          "D": 0,
+          "I": 44,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00010",
+          "snr_db": 0,
+          "per": 2.0952,
+          "S": 42,
+          "D": 0,
+          "I": 46,
+          "N": 42
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00011",
+          "snr_db": 0,
+          "per": 2.0882,
+          "S": 34,
+          "D": 0,
+          "I": 37,
+          "N": 34
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00012",
+          "snr_db": 0,
+          "per": 2.0476,
+          "S": 42,
+          "D": 0,
+          "I": 44,
+          "N": 42
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00013",
+          "snr_db": 0,
+          "per": 2.3333,
+          "S": 15,
+          "D": 0,
+          "I": 20,
+          "N": 15
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00014",
+          "snr_db": 0,
+          "per": 2.6364,
+          "S": 22,
+          "D": 0,
+          "I": 36,
+          "N": 22
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00015",
+          "snr_db": 0,
+          "per": 2.1765,
+          "S": 33,
+          "D": 0,
+          "I": 41,
+          "N": 34
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00016",
+          "snr_db": 0,
+          "per": 1.9318,
+          "S": 44,
+          "D": 0,
+          "I": 41,
+          "N": 44
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00017",
+          "snr_db": 0,
+          "per": 2.1395,
+          "S": 43,
+          "D": 0,
+          "I": 49,
+          "N": 43
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00018",
+          "snr_db": 0,
+          "per": 1.7308,
+          "S": 26,
+          "D": 0,
+          "I": 19,
+          "N": 26
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00019",
+          "snr_db": 0,
+          "per": 2.9412,
+          "S": 17,
+          "D": 0,
+          "I": 33,
+          "N": 17
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00020",
+          "snr_db": 0,
+          "per": 1.8837,
+          "S": 43,
+          "D": 0,
+          "I": 38,
+          "N": 43
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00021",
+          "snr_db": 0,
+          "per": 1.8913,
+          "S": 46,
+          "D": 0,
+          "I": 41,
+          "N": 46
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00022",
+          "snr_db": 0,
+          "per": 1.7317,
+          "S": 41,
+          "D": 0,
+          "I": 30,
+          "N": 41
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00023",
+          "snr_db": 0,
+          "per": 2.0345,
+          "S": 29,
+          "D": 0,
+          "I": 30,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00024",
+          "snr_db": 0,
+          "per": 1.6429,
+          "S": 28,
+          "D": 0,
+          "I": 18,
+          "N": 28
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00025",
+          "snr_db": 0,
+          "per": 2.0385,
+          "S": 26,
+          "D": 0,
+          "I": 27,
+          "N": 26
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00026",
+          "snr_db": 0,
+          "per": 1.8864,
+          "S": 44,
+          "D": 0,
+          "I": 39,
+          "N": 44
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00027",
+          "snr_db": 0,
+          "per": 2.3958,
+          "S": 45,
+          "D": 0,
+          "I": 70,
+          "N": 48
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00028",
+          "snr_db": 0,
+          "per": 2.0714,
+          "S": 28,
+          "D": 0,
+          "I": 30,
+          "N": 28
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00029",
+          "snr_db": 0,
+          "per": 2.6667,
+          "S": 21,
+          "D": 0,
+          "I": 35,
+          "N": 21
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00030",
+          "snr_db": 0,
+          "per": 2.9583,
+          "S": 22,
+          "D": 0,
+          "I": 49,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00031",
+          "snr_db": 0,
+          "per": 1.931,
+          "S": 25,
+          "D": 0,
+          "I": 31,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00032",
+          "snr_db": 0,
+          "per": 2.2917,
+          "S": 24,
+          "D": 0,
+          "I": 31,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00033",
+          "snr_db": 0,
+          "per": 1.7619,
+          "S": 21,
+          "D": 0,
+          "I": 16,
+          "N": 21
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00034",
+          "snr_db": 0,
+          "per": 1.9259,
+          "S": 27,
+          "D": 0,
+          "I": 25,
+          "N": 27
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00035",
+          "snr_db": 0,
+          "per": 2.12,
+          "S": 25,
+          "D": 0,
+          "I": 28,
+          "N": 25
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00036",
+          "snr_db": 0,
+          "per": 2.3214,
+          "S": 28,
+          "D": 0,
+          "I": 37,
+          "N": 28
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00037",
+          "snr_db": 0,
+          "per": 2.1333,
+          "S": 45,
+          "D": 0,
+          "I": 51,
+          "N": 45
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00038",
+          "snr_db": 0,
+          "per": 1.9474,
+          "S": 38,
+          "D": 0,
+          "I": 36,
+          "N": 38
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00039",
+          "snr_db": 0,
+          "per": 2.3333,
+          "S": 33,
+          "D": 0,
+          "I": 44,
+          "N": 33
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00040",
+          "snr_db": 0,
+          "per": 1.9565,
+          "S": 23,
+          "D": 0,
+          "I": 22,
+          "N": 23
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00041",
+          "snr_db": 0,
+          "per": 1.9565,
+          "S": 46,
+          "D": 0,
+          "I": 44,
+          "N": 46
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00042",
+          "snr_db": 0,
+          "per": 1.6897,
+          "S": 29,
+          "D": 0,
+          "I": 20,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00043",
+          "snr_db": 0,
+          "per": 1.8367,
+          "S": 49,
+          "D": 0,
+          "I": 41,
+          "N": 49
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00044",
+          "snr_db": 0,
+          "per": 1.9583,
+          "S": 23,
+          "D": 0,
+          "I": 24,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00045",
+          "snr_db": 0,
+          "per": 2.5,
+          "S": 30,
+          "D": 0,
+          "I": 45,
+          "N": 30
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00046",
+          "snr_db": 0,
+          "per": 2.0323,
+          "S": 31,
+          "D": 0,
+          "I": 32,
+          "N": 31
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00047",
+          "snr_db": 0,
+          "per": 3.0714,
+          "S": 13,
+          "D": 0,
+          "I": 30,
+          "N": 14
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00048",
+          "snr_db": 0,
+          "per": 2.32,
+          "S": 24,
+          "D": 0,
+          "I": 34,
+          "N": 25
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00049",
+          "snr_db": 0,
+          "per": 2.6129,
+          "S": 31,
+          "D": 0,
+          "I": 50,
+          "N": 31
+        }
+      ]
+    }
+  },
+  "snr+5": {
+    "snr_db": 5,
+    "per": 2.592,
+    "details": {
+      "corpus_per": 2.592,
+      "total_distance": 4072,
+      "total_ref_tokens": 1571,
+      "n_utterances": 50,
+      "per_utterance": [
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00000",
+          "snr_db": 5,
+          "per": 2.0345,
+          "S": 25,
+          "D": 0,
+          "I": 34,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00001",
+          "snr_db": 5,
+          "per": 2.6667,
+          "S": 21,
+          "D": 0,
+          "I": 43,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00002",
+          "snr_db": 5,
+          "per": 3.45,
+          "S": 19,
+          "D": 0,
+          "I": 50,
+          "N": 20
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00003",
+          "snr_db": 5,
+          "per": 2.6154,
+          "S": 36,
+          "D": 0,
+          "I": 66,
+          "N": 39
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00004",
+          "snr_db": 5,
+          "per": 2.6757,
+          "S": 34,
+          "D": 0,
+          "I": 65,
+          "N": 37
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00005",
+          "snr_db": 5,
+          "per": 2.4103,
+          "S": 36,
+          "D": 0,
+          "I": 58,
+          "N": 39
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00006",
+          "snr_db": 5,
+          "per": 2.6452,
+          "S": 28,
+          "D": 0,
+          "I": 54,
+          "N": 31
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00007",
+          "snr_db": 5,
+          "per": 2.3143,
+          "S": 31,
+          "D": 0,
+          "I": 50,
+          "N": 35
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00008",
+          "snr_db": 5,
+          "per": 3.3684,
+          "S": 17,
+          "D": 0,
+          "I": 47,
+          "N": 19
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00009",
+          "snr_db": 5,
+          "per": 2.7931,
+          "S": 27,
+          "D": 0,
+          "I": 54,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00010",
+          "snr_db": 5,
+          "per": 2.2143,
+          "S": 38,
+          "D": 0,
+          "I": 55,
+          "N": 42
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00011",
+          "snr_db": 5,
+          "per": 2.7647,
+          "S": 32,
+          "D": 0,
+          "I": 62,
+          "N": 34
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00012",
+          "snr_db": 5,
+          "per": 2.3095,
+          "S": 38,
+          "D": 0,
+          "I": 59,
+          "N": 42
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00013",
+          "snr_db": 5,
+          "per": 3.1333,
+          "S": 15,
+          "D": 0,
+          "I": 32,
+          "N": 15
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00014",
+          "snr_db": 5,
+          "per": 3.8636,
+          "S": 22,
+          "D": 0,
+          "I": 63,
+          "N": 22
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00015",
+          "snr_db": 5,
+          "per": 2.8824,
+          "S": 32,
+          "D": 0,
+          "I": 66,
+          "N": 34
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00016",
+          "snr_db": 5,
+          "per": 2.7727,
+          "S": 43,
+          "D": 0,
+          "I": 79,
+          "N": 44
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00017",
+          "snr_db": 5,
+          "per": 2.3488,
+          "S": 38,
+          "D": 0,
+          "I": 63,
+          "N": 43
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00018",
+          "snr_db": 5,
+          "per": 2.0769,
+          "S": 24,
+          "D": 0,
+          "I": 30,
+          "N": 26
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00019",
+          "snr_db": 5,
+          "per": 3.8824,
+          "S": 16,
+          "D": 0,
+          "I": 50,
+          "N": 17
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00020",
+          "snr_db": 5,
+          "per": 2.4186,
+          "S": 39,
+          "D": 0,
+          "I": 65,
+          "N": 43
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00021",
+          "snr_db": 5,
+          "per": 2.4565,
+          "S": 45,
+          "D": 0,
+          "I": 68,
+          "N": 46
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00022",
+          "snr_db": 5,
+          "per": 2.2683,
+          "S": 38,
+          "D": 0,
+          "I": 55,
+          "N": 41
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00023",
+          "snr_db": 5,
+          "per": 2.1724,
+          "S": 28,
+          "D": 0,
+          "I": 35,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00024",
+          "snr_db": 5,
+          "per": 2.2857,
+          "S": 26,
+          "D": 0,
+          "I": 38,
+          "N": 28
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00025",
+          "snr_db": 5,
+          "per": 2.4615,
+          "S": 26,
+          "D": 0,
+          "I": 38,
+          "N": 26
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00026",
+          "snr_db": 5,
+          "per": 2.0227,
+          "S": 44,
+          "D": 0,
+          "I": 45,
+          "N": 44
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00027",
+          "snr_db": 5,
+          "per": 2.5417,
+          "S": 44,
+          "D": 0,
+          "I": 78,
+          "N": 48
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00028",
+          "snr_db": 5,
+          "per": 2.3214,
+          "S": 28,
+          "D": 0,
+          "I": 37,
+          "N": 28
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00029",
+          "snr_db": 5,
+          "per": 2.8095,
+          "S": 19,
+          "D": 0,
+          "I": 40,
+          "N": 21
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00030",
+          "snr_db": 5,
+          "per": 3.3333,
+          "S": 21,
+          "D": 0,
+          "I": 59,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00031",
+          "snr_db": 5,
+          "per": 2.5172,
+          "S": 25,
+          "D": 0,
+          "I": 48,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00032",
+          "snr_db": 5,
+          "per": 2.75,
+          "S": 22,
+          "D": 0,
+          "I": 44,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00033",
+          "snr_db": 5,
+          "per": 2.5238,
+          "S": 19,
+          "D": 0,
+          "I": 34,
+          "N": 21
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00034",
+          "snr_db": 5,
+          "per": 2.3333,
+          "S": 25,
+          "D": 0,
+          "I": 38,
+          "N": 27
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00035",
+          "snr_db": 5,
+          "per": 2.96,
+          "S": 24,
+          "D": 0,
+          "I": 50,
+          "N": 25
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00036",
+          "snr_db": 5,
+          "per": 3.2857,
+          "S": 27,
+          "D": 0,
+          "I": 65,
+          "N": 28
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00037",
+          "snr_db": 5,
+          "per": 2.7111,
+          "S": 41,
+          "D": 0,
+          "I": 81,
+          "N": 45
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00038",
+          "snr_db": 5,
+          "per": 2.3158,
+          "S": 38,
+          "D": 0,
+          "I": 50,
+          "N": 38
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00039",
+          "snr_db": 5,
+          "per": 2.5152,
+          "S": 33,
+          "D": 0,
+          "I": 50,
+          "N": 33
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00040",
+          "snr_db": 5,
+          "per": 2.4348,
+          "S": 20,
+          "D": 0,
+          "I": 36,
+          "N": 23
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00041",
+          "snr_db": 5,
+          "per": 2.3696,
+          "S": 39,
+          "D": 0,
+          "I": 70,
+          "N": 46
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00042",
+          "snr_db": 5,
+          "per": 2.6207,
+          "S": 28,
+          "D": 0,
+          "I": 48,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00043",
+          "snr_db": 5,
+          "per": 2.1429,
+          "S": 47,
+          "D": 0,
+          "I": 58,
+          "N": 49
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00044",
+          "snr_db": 5,
+          "per": 2.625,
+          "S": 21,
+          "D": 0,
+          "I": 42,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00045",
+          "snr_db": 5,
+          "per": 2.8,
+          "S": 28,
+          "D": 0,
+          "I": 56,
+          "N": 30
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00046",
+          "snr_db": 5,
+          "per": 2.4516,
+          "S": 31,
+          "D": 0,
+          "I": 45,
+          "N": 31
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00047",
+          "snr_db": 5,
+          "per": 3.9286,
+          "S": 13,
+          "D": 0,
+          "I": 42,
+          "N": 14
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00048",
+          "snr_db": 5,
+          "per": 2.64,
+          "S": 22,
+          "D": 0,
+          "I": 44,
+          "N": 25
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00049",
+          "snr_db": 5,
+          "per": 3.2258,
+          "S": 31,
+          "D": 0,
+          "I": 69,
+          "N": 31
+        }
+      ]
+    }
+  },
+  "snr+10": {
+    "snr_db": 10,
+    "per": 2.9153,
+    "details": {
+      "corpus_per": 2.9153,
+      "total_distance": 4580,
+      "total_ref_tokens": 1571,
+      "n_utterances": 50,
+      "per_utterance": [
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00000",
+          "snr_db": 10,
+          "per": 2.3793,
+          "S": 25,
+          "D": 0,
+          "I": 44,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00001",
+          "snr_db": 10,
+          "per": 2.7083,
+          "S": 20,
+          "D": 0,
+          "I": 45,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00002",
+          "snr_db": 10,
+          "per": 3.65,
+          "S": 19,
+          "D": 0,
+          "I": 54,
+          "N": 20
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00003",
+          "snr_db": 10,
+          "per": 3.3333,
+          "S": 36,
+          "D": 0,
+          "I": 94,
+          "N": 39
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00004",
+          "snr_db": 10,
+          "per": 3.0811,
+          "S": 34,
+          "D": 0,
+          "I": 80,
+          "N": 37
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00005",
+          "snr_db": 10,
+          "per": 2.7179,
+          "S": 36,
+          "D": 0,
+          "I": 70,
+          "N": 39
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00006",
+          "snr_db": 10,
+          "per": 2.6774,
+          "S": 28,
+          "D": 0,
+          "I": 55,
+          "N": 31
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00007",
+          "snr_db": 10,
+          "per": 2.4857,
+          "S": 31,
+          "D": 0,
+          "I": 56,
+          "N": 35
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00008",
+          "snr_db": 10,
+          "per": 3.4737,
+          "S": 17,
+          "D": 0,
+          "I": 49,
+          "N": 19
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00009",
+          "snr_db": 10,
+          "per": 3.1724,
+          "S": 27,
+          "D": 0,
+          "I": 65,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00010",
+          "snr_db": 10,
+          "per": 2.9048,
+          "S": 38,
+          "D": 0,
+          "I": 84,
+          "N": 42
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00011",
+          "snr_db": 10,
+          "per": 3.1471,
+          "S": 32,
+          "D": 0,
+          "I": 75,
+          "N": 34
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00012",
+          "snr_db": 10,
+          "per": 2.5,
+          "S": 38,
+          "D": 0,
+          "I": 67,
+          "N": 42
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00013",
+          "snr_db": 10,
+          "per": 3.2667,
+          "S": 14,
+          "D": 0,
+          "I": 35,
+          "N": 15
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00014",
+          "snr_db": 10,
+          "per": 3.8636,
+          "S": 21,
+          "D": 0,
+          "I": 64,
+          "N": 22
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00015",
+          "snr_db": 10,
+          "per": 3.0882,
+          "S": 32,
+          "D": 0,
+          "I": 73,
+          "N": 34
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00016",
+          "snr_db": 10,
+          "per": 2.9091,
+          "S": 43,
+          "D": 0,
+          "I": 85,
+          "N": 44
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00017",
+          "snr_db": 10,
+          "per": 2.814,
+          "S": 38,
+          "D": 0,
+          "I": 83,
+          "N": 43
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00018",
+          "snr_db": 10,
+          "per": 2.1538,
+          "S": 24,
+          "D": 0,
+          "I": 32,
+          "N": 26
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00019",
+          "snr_db": 10,
+          "per": 3.8824,
+          "S": 16,
+          "D": 0,
+          "I": 50,
+          "N": 17
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00020",
+          "snr_db": 10,
+          "per": 2.6279,
+          "S": 38,
+          "D": 0,
+          "I": 75,
+          "N": 43
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00021",
+          "snr_db": 10,
+          "per": 2.5,
+          "S": 43,
+          "D": 0,
+          "I": 72,
+          "N": 46
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00022",
+          "snr_db": 10,
+          "per": 2.4146,
+          "S": 38,
+          "D": 0,
+          "I": 61,
+          "N": 41
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00023",
+          "snr_db": 10,
+          "per": 2.7586,
+          "S": 26,
+          "D": 0,
+          "I": 54,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00024",
+          "snr_db": 10,
+          "per": 2.5357,
+          "S": 26,
+          "D": 0,
+          "I": 45,
+          "N": 28
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00025",
+          "snr_db": 10,
+          "per": 3.2308,
+          "S": 23,
+          "D": 0,
+          "I": 61,
+          "N": 26
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00026",
+          "snr_db": 10,
+          "per": 2.8636,
+          "S": 40,
+          "D": 0,
+          "I": 86,
+          "N": 44
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00027",
+          "snr_db": 10,
+          "per": 2.5208,
+          "S": 43,
+          "D": 0,
+          "I": 78,
+          "N": 48
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00028",
+          "snr_db": 10,
+          "per": 2.9286,
+          "S": 24,
+          "D": 0,
+          "I": 58,
+          "N": 28
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00029",
+          "snr_db": 10,
+          "per": 3.1429,
+          "S": 19,
+          "D": 0,
+          "I": 47,
+          "N": 21
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00030",
+          "snr_db": 10,
+          "per": 3.375,
+          "S": 21,
+          "D": 0,
+          "I": 60,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00031",
+          "snr_db": 10,
+          "per": 2.6897,
+          "S": 25,
+          "D": 0,
+          "I": 53,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00032",
+          "snr_db": 10,
+          "per": 3.0,
+          "S": 22,
+          "D": 0,
+          "I": 50,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00033",
+          "snr_db": 10,
+          "per": 2.9048,
+          "S": 19,
+          "D": 0,
+          "I": 42,
+          "N": 21
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00034",
+          "snr_db": 10,
+          "per": 2.6296,
+          "S": 25,
+          "D": 0,
+          "I": 46,
+          "N": 27
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00035",
+          "snr_db": 10,
+          "per": 3.32,
+          "S": 24,
+          "D": 0,
+          "I": 59,
+          "N": 25
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00036",
+          "snr_db": 10,
+          "per": 3.4286,
+          "S": 27,
+          "D": 0,
+          "I": 69,
+          "N": 28
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00037",
+          "snr_db": 10,
+          "per": 2.9556,
+          "S": 41,
+          "D": 0,
+          "I": 92,
+          "N": 45
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00038",
+          "snr_db": 10,
+          "per": 2.8421,
+          "S": 35,
+          "D": 0,
+          "I": 73,
+          "N": 38
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00039",
+          "snr_db": 10,
+          "per": 2.6364,
+          "S": 25,
+          "D": 0,
+          "I": 62,
+          "N": 33
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00040",
+          "snr_db": 10,
+          "per": 2.913,
+          "S": 20,
+          "D": 0,
+          "I": 47,
+          "N": 23
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00041",
+          "snr_db": 10,
+          "per": 2.7826,
+          "S": 39,
+          "D": 0,
+          "I": 89,
+          "N": 46
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00042",
+          "snr_db": 10,
+          "per": 3.3448,
+          "S": 28,
+          "D": 0,
+          "I": 69,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00043",
+          "snr_db": 10,
+          "per": 2.7959,
+          "S": 46,
+          "D": 0,
+          "I": 91,
+          "N": 49
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00044",
+          "snr_db": 10,
+          "per": 2.875,
+          "S": 21,
+          "D": 0,
+          "I": 48,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00045",
+          "snr_db": 10,
+          "per": 3.0,
+          "S": 28,
+          "D": 0,
+          "I": 62,
+          "N": 30
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00046",
+          "snr_db": 10,
+          "per": 2.9355,
+          "S": 29,
+          "D": 0,
+          "I": 62,
+          "N": 31
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00047",
+          "snr_db": 10,
+          "per": 4.2857,
+          "S": 13,
+          "D": 0,
+          "I": 47,
+          "N": 14
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00048",
+          "snr_db": 10,
+          "per": 3.08,
+          "S": 22,
+          "D": 0,
+          "I": 55,
+          "N": 25
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00049",
+          "snr_db": 10,
+          "per": 3.4839,
+          "S": 31,
+          "D": 0,
+          "I": 77,
+          "N": 31
+        }
+      ]
+    }
+  },
+  "snr+15": {
+    "snr_db": 15,
+    "per": 3.0929,
+    "details": {
+      "corpus_per": 3.0929,
+      "total_distance": 4859,
+      "total_ref_tokens": 1571,
+      "n_utterances": 50,
+      "per_utterance": [
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00000",
+          "snr_db": 15,
+          "per": 2.6207,
+          "S": 25,
+          "D": 0,
+          "I": 51,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00001",
+          "snr_db": 15,
+          "per": 2.8333,
+          "S": 20,
+          "D": 0,
+          "I": 48,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00002",
+          "snr_db": 15,
+          "per": 3.75,
+          "S": 19,
+          "D": 0,
+          "I": 56,
+          "N": 20
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00003",
+          "snr_db": 15,
+          "per": 3.6154,
+          "S": 36,
+          "D": 0,
+          "I": 105,
+          "N": 39
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00004",
+          "snr_db": 15,
+          "per": 3.1351,
+          "S": 34,
+          "D": 0,
+          "I": 82,
+          "N": 37
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00005",
+          "snr_db": 15,
+          "per": 2.7692,
+          "S": 36,
+          "D": 0,
+          "I": 72,
+          "N": 39
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00006",
+          "snr_db": 15,
+          "per": 3.0645,
+          "S": 28,
+          "D": 0,
+          "I": 67,
+          "N": 31
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00007",
+          "snr_db": 15,
+          "per": 2.6857,
+          "S": 31,
+          "D": 0,
+          "I": 63,
+          "N": 35
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00008",
+          "snr_db": 15,
+          "per": 3.5789,
+          "S": 17,
+          "D": 0,
+          "I": 51,
+          "N": 19
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00009",
+          "snr_db": 15,
+          "per": 3.2414,
+          "S": 27,
+          "D": 0,
+          "I": 67,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00010",
+          "snr_db": 15,
+          "per": 3.1667,
+          "S": 38,
+          "D": 0,
+          "I": 95,
+          "N": 42
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00011",
+          "snr_db": 15,
+          "per": 3.1765,
+          "S": 32,
+          "D": 0,
+          "I": 76,
+          "N": 34
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00012",
+          "snr_db": 15,
+          "per": 2.6905,
+          "S": 38,
+          "D": 0,
+          "I": 75,
+          "N": 42
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00013",
+          "snr_db": 15,
+          "per": 3.4,
+          "S": 14,
+          "D": 0,
+          "I": 37,
+          "N": 15
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00014",
+          "snr_db": 15,
+          "per": 3.9545,
+          "S": 21,
+          "D": 0,
+          "I": 66,
+          "N": 22
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00015",
+          "snr_db": 15,
+          "per": 3.2059,
+          "S": 32,
+          "D": 0,
+          "I": 77,
+          "N": 34
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00016",
+          "snr_db": 15,
+          "per": 3.1591,
+          "S": 43,
+          "D": 0,
+          "I": 96,
+          "N": 44
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00017",
+          "snr_db": 15,
+          "per": 3.1395,
+          "S": 38,
+          "D": 0,
+          "I": 97,
+          "N": 43
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00018",
+          "snr_db": 15,
+          "per": 2.3462,
+          "S": 23,
+          "D": 0,
+          "I": 38,
+          "N": 26
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00019",
+          "snr_db": 15,
+          "per": 3.8824,
+          "S": 16,
+          "D": 0,
+          "I": 50,
+          "N": 17
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00020",
+          "snr_db": 15,
+          "per": 2.907,
+          "S": 39,
+          "D": 0,
+          "I": 86,
+          "N": 43
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00021",
+          "snr_db": 15,
+          "per": 2.8261,
+          "S": 43,
+          "D": 0,
+          "I": 87,
+          "N": 46
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00022",
+          "snr_db": 15,
+          "per": 2.7073,
+          "S": 38,
+          "D": 0,
+          "I": 73,
+          "N": 41
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00023",
+          "snr_db": 15,
+          "per": 2.8966,
+          "S": 26,
+          "D": 0,
+          "I": 58,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00024",
+          "snr_db": 15,
+          "per": 2.6786,
+          "S": 25,
+          "D": 0,
+          "I": 50,
+          "N": 28
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00025",
+          "snr_db": 15,
+          "per": 3.3846,
+          "S": 23,
+          "D": 0,
+          "I": 65,
+          "N": 26
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00026",
+          "snr_db": 15,
+          "per": 2.8864,
+          "S": 40,
+          "D": 0,
+          "I": 87,
+          "N": 44
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00027",
+          "snr_db": 15,
+          "per": 2.625,
+          "S": 43,
+          "D": 0,
+          "I": 83,
+          "N": 48
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00028",
+          "snr_db": 15,
+          "per": 3.1071,
+          "S": 24,
+          "D": 0,
+          "I": 63,
+          "N": 28
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00029",
+          "snr_db": 15,
+          "per": 3.1429,
+          "S": 19,
+          "D": 0,
+          "I": 47,
+          "N": 21
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00030",
+          "snr_db": 15,
+          "per": 3.3333,
+          "S": 21,
+          "D": 0,
+          "I": 59,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00031",
+          "snr_db": 15,
+          "per": 3.0,
+          "S": 25,
+          "D": 0,
+          "I": 62,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00032",
+          "snr_db": 15,
+          "per": 3.25,
+          "S": 22,
+          "D": 0,
+          "I": 56,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00033",
+          "snr_db": 15,
+          "per": 3.0952,
+          "S": 19,
+          "D": 0,
+          "I": 46,
+          "N": 21
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00034",
+          "snr_db": 15,
+          "per": 2.7037,
+          "S": 25,
+          "D": 0,
+          "I": 48,
+          "N": 27
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00035",
+          "snr_db": 15,
+          "per": 3.4,
+          "S": 24,
+          "D": 0,
+          "I": 61,
+          "N": 25
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00036",
+          "snr_db": 15,
+          "per": 3.6429,
+          "S": 27,
+          "D": 0,
+          "I": 75,
+          "N": 28
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00037",
+          "snr_db": 15,
+          "per": 3.1556,
+          "S": 41,
+          "D": 0,
+          "I": 101,
+          "N": 45
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00038",
+          "snr_db": 15,
+          "per": 3.1053,
+          "S": 35,
+          "D": 0,
+          "I": 83,
+          "N": 38
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00039",
+          "snr_db": 15,
+          "per": 2.697,
+          "S": 24,
+          "D": 0,
+          "I": 65,
+          "N": 33
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00040",
+          "snr_db": 15,
+          "per": 2.9565,
+          "S": 20,
+          "D": 0,
+          "I": 48,
+          "N": 23
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00041",
+          "snr_db": 15,
+          "per": 3.1522,
+          "S": 39,
+          "D": 0,
+          "I": 106,
+          "N": 46
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00042",
+          "snr_db": 15,
+          "per": 3.4138,
+          "S": 28,
+          "D": 0,
+          "I": 71,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00043",
+          "snr_db": 15,
+          "per": 3.0816,
+          "S": 46,
+          "D": 0,
+          "I": 105,
+          "N": 49
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00044",
+          "snr_db": 15,
+          "per": 3.0,
+          "S": 21,
+          "D": 0,
+          "I": 51,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00045",
+          "snr_db": 15,
+          "per": 3.1333,
+          "S": 28,
+          "D": 0,
+          "I": 66,
+          "N": 30
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00046",
+          "snr_db": 15,
+          "per": 3.2258,
+          "S": 29,
+          "D": 0,
+          "I": 71,
+          "N": 31
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00047",
+          "snr_db": 15,
+          "per": 4.6429,
+          "S": 13,
+          "D": 0,
+          "I": 52,
+          "N": 14
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00048",
+          "snr_db": 15,
+          "per": 3.16,
+          "S": 22,
+          "D": 0,
+          "I": 57,
+          "N": 25
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00049",
+          "snr_db": 15,
+          "per": 3.5806,
+          "S": 31,
+          "D": 0,
+          "I": 80,
+          "N": 31
+        }
+      ]
+    }
+  },
+  "snr+20": {
+    "snr_db": 20,
+    "per": 3.1566,
+    "details": {
+      "corpus_per": 3.1566,
+      "total_distance": 4959,
+      "total_ref_tokens": 1571,
+      "n_utterances": 50,
+      "per_utterance": [
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00000",
+          "snr_db": 20,
+          "per": 2.7586,
+          "S": 25,
+          "D": 0,
+          "I": 55,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00001",
+          "snr_db": 20,
+          "per": 2.875,
+          "S": 20,
+          "D": 0,
+          "I": 49,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00002",
+          "snr_db": 20,
+          "per": 3.95,
+          "S": 19,
+          "D": 0,
+          "I": 60,
+          "N": 20
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00003",
+          "snr_db": 20,
+          "per": 3.5897,
+          "S": 36,
+          "D": 0,
+          "I": 104,
+          "N": 39
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00004",
+          "snr_db": 20,
+          "per": 3.1892,
+          "S": 34,
+          "D": 0,
+          "I": 84,
+          "N": 37
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00005",
+          "snr_db": 20,
+          "per": 2.8718,
+          "S": 36,
+          "D": 0,
+          "I": 76,
+          "N": 39
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00006",
+          "snr_db": 20,
+          "per": 3.0968,
+          "S": 28,
+          "D": 0,
+          "I": 68,
+          "N": 31
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00007",
+          "snr_db": 20,
+          "per": 2.8,
+          "S": 31,
+          "D": 0,
+          "I": 67,
+          "N": 35
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00008",
+          "snr_db": 20,
+          "per": 3.5789,
+          "S": 17,
+          "D": 0,
+          "I": 51,
+          "N": 19
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00009",
+          "snr_db": 20,
+          "per": 3.3103,
+          "S": 27,
+          "D": 0,
+          "I": 69,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00010",
+          "snr_db": 20,
+          "per": 3.2143,
+          "S": 38,
+          "D": 0,
+          "I": 97,
+          "N": 42
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00011",
+          "snr_db": 20,
+          "per": 3.2647,
+          "S": 32,
+          "D": 0,
+          "I": 79,
+          "N": 34
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00012",
+          "snr_db": 20,
+          "per": 2.7619,
+          "S": 37,
+          "D": 0,
+          "I": 79,
+          "N": 42
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00013",
+          "snr_db": 20,
+          "per": 3.6,
+          "S": 14,
+          "D": 0,
+          "I": 40,
+          "N": 15
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00014",
+          "snr_db": 20,
+          "per": 4.0455,
+          "S": 21,
+          "D": 0,
+          "I": 68,
+          "N": 22
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00015",
+          "snr_db": 20,
+          "per": 3.1471,
+          "S": 32,
+          "D": 0,
+          "I": 75,
+          "N": 34
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00016",
+          "snr_db": 20,
+          "per": 3.2273,
+          "S": 43,
+          "D": 0,
+          "I": 99,
+          "N": 44
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00017",
+          "snr_db": 20,
+          "per": 3.1628,
+          "S": 38,
+          "D": 0,
+          "I": 98,
+          "N": 43
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00018",
+          "snr_db": 20,
+          "per": 2.3846,
+          "S": 23,
+          "D": 0,
+          "I": 39,
+          "N": 26
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00019",
+          "snr_db": 20,
+          "per": 3.9412,
+          "S": 16,
+          "D": 0,
+          "I": 51,
+          "N": 17
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00020",
+          "snr_db": 20,
+          "per": 3.0,
+          "S": 39,
+          "D": 0,
+          "I": 90,
+          "N": 43
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00021",
+          "snr_db": 20,
+          "per": 2.9348,
+          "S": 43,
+          "D": 0,
+          "I": 92,
+          "N": 46
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00022",
+          "snr_db": 20,
+          "per": 2.8293,
+          "S": 38,
+          "D": 0,
+          "I": 78,
+          "N": 41
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00023",
+          "snr_db": 20,
+          "per": 3.0,
+          "S": 26,
+          "D": 0,
+          "I": 61,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00024",
+          "snr_db": 20,
+          "per": 2.7143,
+          "S": 26,
+          "D": 0,
+          "I": 50,
+          "N": 28
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00025",
+          "snr_db": 20,
+          "per": 3.3846,
+          "S": 24,
+          "D": 0,
+          "I": 64,
+          "N": 26
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00026",
+          "snr_db": 20,
+          "per": 3.0682,
+          "S": 41,
+          "D": 0,
+          "I": 94,
+          "N": 44
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00027",
+          "snr_db": 20,
+          "per": 2.625,
+          "S": 43,
+          "D": 0,
+          "I": 83,
+          "N": 48
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00028",
+          "snr_db": 20,
+          "per": 3.1786,
+          "S": 24,
+          "D": 0,
+          "I": 65,
+          "N": 28
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00029",
+          "snr_db": 20,
+          "per": 3.1429,
+          "S": 19,
+          "D": 0,
+          "I": 47,
+          "N": 21
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00030",
+          "snr_db": 20,
+          "per": 3.4583,
+          "S": 21,
+          "D": 0,
+          "I": 62,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00031",
+          "snr_db": 20,
+          "per": 3.0345,
+          "S": 25,
+          "D": 0,
+          "I": 63,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00032",
+          "snr_db": 20,
+          "per": 3.25,
+          "S": 22,
+          "D": 0,
+          "I": 56,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00033",
+          "snr_db": 20,
+          "per": 3.1905,
+          "S": 19,
+          "D": 0,
+          "I": 48,
+          "N": 21
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00034",
+          "snr_db": 20,
+          "per": 2.7778,
+          "S": 25,
+          "D": 0,
+          "I": 50,
+          "N": 27
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00035",
+          "snr_db": 20,
+          "per": 3.52,
+          "S": 24,
+          "D": 0,
+          "I": 64,
+          "N": 25
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00036",
+          "snr_db": 20,
+          "per": 3.7143,
+          "S": 27,
+          "D": 0,
+          "I": 77,
+          "N": 28
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00037",
+          "snr_db": 20,
+          "per": 3.1333,
+          "S": 41,
+          "D": 0,
+          "I": 100,
+          "N": 45
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00038",
+          "snr_db": 20,
+          "per": 3.2368,
+          "S": 35,
+          "D": 0,
+          "I": 88,
+          "N": 38
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00039",
+          "snr_db": 20,
+          "per": 2.7273,
+          "S": 24,
+          "D": 0,
+          "I": 66,
+          "N": 33
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00040",
+          "snr_db": 20,
+          "per": 3.0,
+          "S": 20,
+          "D": 0,
+          "I": 49,
+          "N": 23
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00041",
+          "snr_db": 20,
+          "per": 3.1957,
+          "S": 39,
+          "D": 0,
+          "I": 108,
+          "N": 46
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00042",
+          "snr_db": 20,
+          "per": 3.5172,
+          "S": 28,
+          "D": 0,
+          "I": 74,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00043",
+          "snr_db": 20,
+          "per": 3.0612,
+          "S": 46,
+          "D": 0,
+          "I": 104,
+          "N": 49
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00044",
+          "snr_db": 20,
+          "per": 3.0417,
+          "S": 21,
+          "D": 0,
+          "I": 52,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00045",
+          "snr_db": 20,
+          "per": 3.2333,
+          "S": 28,
+          "D": 0,
+          "I": 69,
+          "N": 30
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00046",
+          "snr_db": 20,
+          "per": 3.3226,
+          "S": 29,
+          "D": 0,
+          "I": 74,
+          "N": 31
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00047",
+          "snr_db": 20,
+          "per": 4.5,
+          "S": 13,
+          "D": 0,
+          "I": 50,
+          "N": 14
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00048",
+          "snr_db": 20,
+          "per": 3.32,
+          "S": 22,
+          "D": 0,
+          "I": 61,
+          "N": 25
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00049",
+          "snr_db": 20,
+          "per": 3.6452,
+          "S": 31,
+          "D": 0,
+          "I": 82,
+          "N": 31
+        }
+      ]
+    }
+  },
+  "snr+25": {
+    "snr_db": 25,
+    "per": 3.163,
+    "details": {
+      "corpus_per": 3.163,
+      "total_distance": 4969,
+      "total_ref_tokens": 1571,
+      "n_utterances": 50,
+      "per_utterance": [
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00000",
+          "snr_db": 25,
+          "per": 2.8276,
+          "S": 25,
+          "D": 0,
+          "I": 57,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00001",
+          "snr_db": 25,
+          "per": 2.7917,
+          "S": 20,
+          "D": 0,
+          "I": 47,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00002",
+          "snr_db": 25,
+          "per": 3.95,
+          "S": 19,
+          "D": 0,
+          "I": 60,
+          "N": 20
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00003",
+          "snr_db": 25,
+          "per": 3.5641,
+          "S": 36,
+          "D": 0,
+          "I": 103,
+          "N": 39
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00004",
+          "snr_db": 25,
+          "per": 3.2703,
+          "S": 34,
+          "D": 0,
+          "I": 87,
+          "N": 37
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00005",
+          "snr_db": 25,
+          "per": 2.8462,
+          "S": 36,
+          "D": 0,
+          "I": 75,
+          "N": 39
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00006",
+          "snr_db": 25,
+          "per": 3.0323,
+          "S": 28,
+          "D": 0,
+          "I": 66,
+          "N": 31
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00007",
+          "snr_db": 25,
+          "per": 2.8,
+          "S": 31,
+          "D": 0,
+          "I": 67,
+          "N": 35
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00008",
+          "snr_db": 25,
+          "per": 3.5789,
+          "S": 17,
+          "D": 0,
+          "I": 51,
+          "N": 19
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00009",
+          "snr_db": 25,
+          "per": 3.2759,
+          "S": 27,
+          "D": 0,
+          "I": 68,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00010",
+          "snr_db": 25,
+          "per": 3.1905,
+          "S": 38,
+          "D": 0,
+          "I": 96,
+          "N": 42
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00011",
+          "snr_db": 25,
+          "per": 3.2353,
+          "S": 32,
+          "D": 0,
+          "I": 78,
+          "N": 34
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00012",
+          "snr_db": 25,
+          "per": 2.7857,
+          "S": 37,
+          "D": 0,
+          "I": 80,
+          "N": 42
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00013",
+          "snr_db": 25,
+          "per": 3.6667,
+          "S": 14,
+          "D": 0,
+          "I": 41,
+          "N": 15
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00014",
+          "snr_db": 25,
+          "per": 4.0455,
+          "S": 20,
+          "D": 0,
+          "I": 69,
+          "N": 22
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00015",
+          "snr_db": 25,
+          "per": 3.2353,
+          "S": 32,
+          "D": 0,
+          "I": 78,
+          "N": 34
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00016",
+          "snr_db": 25,
+          "per": 3.1818,
+          "S": 43,
+          "D": 0,
+          "I": 97,
+          "N": 44
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00017",
+          "snr_db": 25,
+          "per": 3.1163,
+          "S": 38,
+          "D": 0,
+          "I": 96,
+          "N": 43
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00018",
+          "snr_db": 25,
+          "per": 2.4231,
+          "S": 23,
+          "D": 0,
+          "I": 40,
+          "N": 26
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00019",
+          "snr_db": 25,
+          "per": 3.9412,
+          "S": 16,
+          "D": 0,
+          "I": 51,
+          "N": 17
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00020",
+          "snr_db": 25,
+          "per": 3.0,
+          "S": 39,
+          "D": 0,
+          "I": 90,
+          "N": 43
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00021",
+          "snr_db": 25,
+          "per": 2.913,
+          "S": 43,
+          "D": 0,
+          "I": 91,
+          "N": 46
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00022",
+          "snr_db": 25,
+          "per": 2.7561,
+          "S": 38,
+          "D": 0,
+          "I": 75,
+          "N": 41
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00023",
+          "snr_db": 25,
+          "per": 3.0,
+          "S": 26,
+          "D": 0,
+          "I": 61,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00024",
+          "snr_db": 25,
+          "per": 2.75,
+          "S": 26,
+          "D": 0,
+          "I": 51,
+          "N": 28
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00025",
+          "snr_db": 25,
+          "per": 3.3462,
+          "S": 24,
+          "D": 0,
+          "I": 63,
+          "N": 26
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00026",
+          "snr_db": 25,
+          "per": 3.0227,
+          "S": 41,
+          "D": 0,
+          "I": 92,
+          "N": 44
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00027",
+          "snr_db": 25,
+          "per": 2.625,
+          "S": 43,
+          "D": 0,
+          "I": 83,
+          "N": 48
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00028",
+          "snr_db": 25,
+          "per": 3.25,
+          "S": 24,
+          "D": 0,
+          "I": 67,
+          "N": 28
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00029",
+          "snr_db": 25,
+          "per": 3.1905,
+          "S": 19,
+          "D": 0,
+          "I": 48,
+          "N": 21
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00030",
+          "snr_db": 25,
+          "per": 3.6667,
+          "S": 21,
+          "D": 0,
+          "I": 67,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00031",
+          "snr_db": 25,
+          "per": 3.069,
+          "S": 25,
+          "D": 0,
+          "I": 64,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00032",
+          "snr_db": 25,
+          "per": 3.2917,
+          "S": 22,
+          "D": 0,
+          "I": 57,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00033",
+          "snr_db": 25,
+          "per": 3.1429,
+          "S": 19,
+          "D": 0,
+          "I": 47,
+          "N": 21
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00034",
+          "snr_db": 25,
+          "per": 2.9259,
+          "S": 25,
+          "D": 0,
+          "I": 54,
+          "N": 27
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00035",
+          "snr_db": 25,
+          "per": 3.44,
+          "S": 24,
+          "D": 0,
+          "I": 62,
+          "N": 25
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00036",
+          "snr_db": 25,
+          "per": 3.7857,
+          "S": 27,
+          "D": 0,
+          "I": 79,
+          "N": 28
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00037",
+          "snr_db": 25,
+          "per": 3.1778,
+          "S": 41,
+          "D": 0,
+          "I": 102,
+          "N": 45
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00038",
+          "snr_db": 25,
+          "per": 3.1316,
+          "S": 35,
+          "D": 0,
+          "I": 84,
+          "N": 38
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00039",
+          "snr_db": 25,
+          "per": 2.7576,
+          "S": 24,
+          "D": 0,
+          "I": 67,
+          "N": 33
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00040",
+          "snr_db": 25,
+          "per": 3.1304,
+          "S": 20,
+          "D": 0,
+          "I": 52,
+          "N": 23
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00041",
+          "snr_db": 25,
+          "per": 3.2174,
+          "S": 39,
+          "D": 0,
+          "I": 109,
+          "N": 46
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00042",
+          "snr_db": 25,
+          "per": 3.5517,
+          "S": 28,
+          "D": 0,
+          "I": 75,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00043",
+          "snr_db": 25,
+          "per": 3.0816,
+          "S": 46,
+          "D": 0,
+          "I": 105,
+          "N": 49
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00044",
+          "snr_db": 25,
+          "per": 3.125,
+          "S": 21,
+          "D": 0,
+          "I": 54,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00045",
+          "snr_db": 25,
+          "per": 3.1667,
+          "S": 28,
+          "D": 0,
+          "I": 67,
+          "N": 30
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00046",
+          "snr_db": 25,
+          "per": 3.3548,
+          "S": 29,
+          "D": 0,
+          "I": 75,
+          "N": 31
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00047",
+          "snr_db": 25,
+          "per": 4.4286,
+          "S": 13,
+          "D": 0,
+          "I": 49,
+          "N": 14
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00048",
+          "snr_db": 25,
+          "per": 3.32,
+          "S": 22,
+          "D": 0,
+          "I": 61,
+          "N": 25
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00049",
+          "snr_db": 25,
+          "per": 3.6452,
+          "S": 31,
+          "D": 0,
+          "I": 82,
+          "N": 31
+        }
+      ]
+    }
+  },
+  "snr+30": {
+    "snr_db": 30,
+    "per": 3.1572,
+    "details": {
+      "corpus_per": 3.1572,
+      "total_distance": 4960,
+      "total_ref_tokens": 1571,
+      "n_utterances": 50,
+      "per_utterance": [
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00000",
+          "snr_db": 30,
+          "per": 2.8276,
+          "S": 25,
+          "D": 0,
+          "I": 57,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00001",
+          "snr_db": 30,
+          "per": 2.7917,
+          "S": 20,
+          "D": 0,
+          "I": 47,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00002",
+          "snr_db": 30,
+          "per": 3.95,
+          "S": 19,
+          "D": 0,
+          "I": 60,
+          "N": 20
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00003",
+          "snr_db": 30,
+          "per": 3.5897,
+          "S": 36,
+          "D": 0,
+          "I": 104,
+          "N": 39
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00004",
+          "snr_db": 30,
+          "per": 3.2432,
+          "S": 34,
+          "D": 0,
+          "I": 86,
+          "N": 37
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00005",
+          "snr_db": 30,
+          "per": 2.8718,
+          "S": 36,
+          "D": 0,
+          "I": 76,
+          "N": 39
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00006",
+          "snr_db": 30,
+          "per": 3.0,
+          "S": 28,
+          "D": 0,
+          "I": 65,
+          "N": 31
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00007",
+          "snr_db": 30,
+          "per": 2.8,
+          "S": 31,
+          "D": 0,
+          "I": 67,
+          "N": 35
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00008",
+          "snr_db": 30,
+          "per": 3.5789,
+          "S": 17,
+          "D": 0,
+          "I": 51,
+          "N": 19
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00009",
+          "snr_db": 30,
+          "per": 3.3793,
+          "S": 27,
+          "D": 0,
+          "I": 71,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00010",
+          "snr_db": 30,
+          "per": 3.1667,
+          "S": 38,
+          "D": 0,
+          "I": 95,
+          "N": 42
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00011",
+          "snr_db": 30,
+          "per": 3.2353,
+          "S": 32,
+          "D": 0,
+          "I": 78,
+          "N": 34
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00012",
+          "snr_db": 30,
+          "per": 2.7143,
+          "S": 37,
+          "D": 0,
+          "I": 77,
+          "N": 42
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00013",
+          "snr_db": 30,
+          "per": 3.6667,
+          "S": 14,
+          "D": 0,
+          "I": 41,
+          "N": 15
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00014",
+          "snr_db": 30,
+          "per": 4.0455,
+          "S": 20,
+          "D": 0,
+          "I": 69,
+          "N": 22
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00015",
+          "snr_db": 30,
+          "per": 3.2647,
+          "S": 32,
+          "D": 0,
+          "I": 79,
+          "N": 34
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00016",
+          "snr_db": 30,
+          "per": 3.1364,
+          "S": 43,
+          "D": 0,
+          "I": 95,
+          "N": 44
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00017",
+          "snr_db": 30,
+          "per": 3.1163,
+          "S": 38,
+          "D": 0,
+          "I": 96,
+          "N": 43
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00018",
+          "snr_db": 30,
+          "per": 2.4231,
+          "S": 23,
+          "D": 0,
+          "I": 40,
+          "N": 26
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00019",
+          "snr_db": 30,
+          "per": 3.8235,
+          "S": 16,
+          "D": 0,
+          "I": 49,
+          "N": 17
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00020",
+          "snr_db": 30,
+          "per": 2.9302,
+          "S": 39,
+          "D": 0,
+          "I": 87,
+          "N": 43
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00021",
+          "snr_db": 30,
+          "per": 2.9348,
+          "S": 43,
+          "D": 0,
+          "I": 92,
+          "N": 46
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00022",
+          "snr_db": 30,
+          "per": 2.7561,
+          "S": 38,
+          "D": 0,
+          "I": 75,
+          "N": 41
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00023",
+          "snr_db": 30,
+          "per": 3.0,
+          "S": 26,
+          "D": 0,
+          "I": 61,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00024",
+          "snr_db": 30,
+          "per": 2.7143,
+          "S": 26,
+          "D": 0,
+          "I": 50,
+          "N": 28
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00025",
+          "snr_db": 30,
+          "per": 3.2692,
+          "S": 23,
+          "D": 0,
+          "I": 62,
+          "N": 26
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00026",
+          "snr_db": 30,
+          "per": 3.0,
+          "S": 41,
+          "D": 0,
+          "I": 91,
+          "N": 44
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00027",
+          "snr_db": 30,
+          "per": 2.5833,
+          "S": 43,
+          "D": 0,
+          "I": 81,
+          "N": 48
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00028",
+          "snr_db": 30,
+          "per": 3.2857,
+          "S": 24,
+          "D": 0,
+          "I": 68,
+          "N": 28
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00029",
+          "snr_db": 30,
+          "per": 3.2381,
+          "S": 19,
+          "D": 0,
+          "I": 49,
+          "N": 21
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00030",
+          "snr_db": 30,
+          "per": 3.625,
+          "S": 21,
+          "D": 0,
+          "I": 66,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00031",
+          "snr_db": 30,
+          "per": 3.0345,
+          "S": 25,
+          "D": 0,
+          "I": 63,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00032",
+          "snr_db": 30,
+          "per": 3.2083,
+          "S": 22,
+          "D": 0,
+          "I": 55,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00033",
+          "snr_db": 30,
+          "per": 3.1429,
+          "S": 19,
+          "D": 0,
+          "I": 47,
+          "N": 21
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00034",
+          "snr_db": 30,
+          "per": 2.9259,
+          "S": 25,
+          "D": 0,
+          "I": 54,
+          "N": 27
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00035",
+          "snr_db": 30,
+          "per": 3.4,
+          "S": 24,
+          "D": 0,
+          "I": 61,
+          "N": 25
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00036",
+          "snr_db": 30,
+          "per": 3.7857,
+          "S": 27,
+          "D": 0,
+          "I": 79,
+          "N": 28
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00037",
+          "snr_db": 30,
+          "per": 3.2222,
+          "S": 41,
+          "D": 0,
+          "I": 104,
+          "N": 45
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00038",
+          "snr_db": 30,
+          "per": 3.1316,
+          "S": 35,
+          "D": 0,
+          "I": 84,
+          "N": 38
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00039",
+          "snr_db": 30,
+          "per": 2.7273,
+          "S": 24,
+          "D": 0,
+          "I": 66,
+          "N": 33
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00040",
+          "snr_db": 30,
+          "per": 3.1739,
+          "S": 20,
+          "D": 0,
+          "I": 53,
+          "N": 23
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00041",
+          "snr_db": 30,
+          "per": 3.2391,
+          "S": 39,
+          "D": 0,
+          "I": 110,
+          "N": 46
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00042",
+          "snr_db": 30,
+          "per": 3.5517,
+          "S": 28,
+          "D": 0,
+          "I": 75,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00043",
+          "snr_db": 30,
+          "per": 3.1224,
+          "S": 46,
+          "D": 0,
+          "I": 107,
+          "N": 49
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00044",
+          "snr_db": 30,
+          "per": 3.0833,
+          "S": 21,
+          "D": 0,
+          "I": 53,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00045",
+          "snr_db": 30,
+          "per": 3.1667,
+          "S": 28,
+          "D": 0,
+          "I": 67,
+          "N": 30
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00046",
+          "snr_db": 30,
+          "per": 3.3871,
+          "S": 29,
+          "D": 0,
+          "I": 76,
+          "N": 31
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00047",
+          "snr_db": 30,
+          "per": 4.5714,
+          "S": 13,
+          "D": 0,
+          "I": 51,
+          "N": 14
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00048",
+          "snr_db": 30,
+          "per": 3.32,
+          "S": 22,
+          "D": 0,
+          "I": 61,
+          "N": 25
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00049",
+          "snr_db": 30,
+          "per": 3.6129,
+          "S": 31,
+          "D": 0,
+          "I": 81,
+          "N": 31
+        }
+      ]
+    }
+  },
+  "snr+40": {
+    "snr_db": 40,
+    "per": 3.1636,
+    "details": {
+      "corpus_per": 3.1636,
+      "total_distance": 4970,
+      "total_ref_tokens": 1571,
+      "n_utterances": 50,
+      "per_utterance": [
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00000",
+          "snr_db": 40,
+          "per": 2.7931,
+          "S": 25,
+          "D": 0,
+          "I": 56,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00001",
+          "snr_db": 40,
+          "per": 2.7917,
+          "S": 20,
+          "D": 0,
+          "I": 47,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00002",
+          "snr_db": 40,
+          "per": 3.95,
+          "S": 19,
+          "D": 0,
+          "I": 60,
+          "N": 20
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00003",
+          "snr_db": 40,
+          "per": 3.641,
+          "S": 36,
+          "D": 0,
+          "I": 106,
+          "N": 39
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00004",
+          "snr_db": 40,
+          "per": 3.2162,
+          "S": 34,
+          "D": 0,
+          "I": 85,
+          "N": 37
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00005",
+          "snr_db": 40,
+          "per": 2.8718,
+          "S": 36,
+          "D": 0,
+          "I": 76,
+          "N": 39
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00006",
+          "snr_db": 40,
+          "per": 3.0645,
+          "S": 28,
+          "D": 0,
+          "I": 67,
+          "N": 31
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00007",
+          "snr_db": 40,
+          "per": 2.7429,
+          "S": 31,
+          "D": 0,
+          "I": 65,
+          "N": 35
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00008",
+          "snr_db": 40,
+          "per": 3.6316,
+          "S": 17,
+          "D": 0,
+          "I": 52,
+          "N": 19
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00009",
+          "snr_db": 40,
+          "per": 3.3793,
+          "S": 27,
+          "D": 0,
+          "I": 71,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00010",
+          "snr_db": 40,
+          "per": 3.1429,
+          "S": 38,
+          "D": 0,
+          "I": 94,
+          "N": 42
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00011",
+          "snr_db": 40,
+          "per": 3.2353,
+          "S": 32,
+          "D": 0,
+          "I": 78,
+          "N": 34
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00012",
+          "snr_db": 40,
+          "per": 2.7619,
+          "S": 37,
+          "D": 0,
+          "I": 79,
+          "N": 42
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00013",
+          "snr_db": 40,
+          "per": 3.6667,
+          "S": 14,
+          "D": 0,
+          "I": 41,
+          "N": 15
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00014",
+          "snr_db": 40,
+          "per": 4.0909,
+          "S": 20,
+          "D": 0,
+          "I": 70,
+          "N": 22
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00015",
+          "snr_db": 40,
+          "per": 3.2647,
+          "S": 32,
+          "D": 0,
+          "I": 79,
+          "N": 34
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00016",
+          "snr_db": 40,
+          "per": 3.2045,
+          "S": 43,
+          "D": 0,
+          "I": 98,
+          "N": 44
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00017",
+          "snr_db": 40,
+          "per": 3.1395,
+          "S": 38,
+          "D": 0,
+          "I": 97,
+          "N": 43
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00018",
+          "snr_db": 40,
+          "per": 2.4615,
+          "S": 23,
+          "D": 0,
+          "I": 41,
+          "N": 26
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00019",
+          "snr_db": 40,
+          "per": 3.8235,
+          "S": 16,
+          "D": 0,
+          "I": 49,
+          "N": 17
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00020",
+          "snr_db": 40,
+          "per": 2.8605,
+          "S": 39,
+          "D": 0,
+          "I": 84,
+          "N": 43
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00021",
+          "snr_db": 40,
+          "per": 2.8696,
+          "S": 43,
+          "D": 0,
+          "I": 89,
+          "N": 46
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00022",
+          "snr_db": 40,
+          "per": 2.8049,
+          "S": 38,
+          "D": 0,
+          "I": 77,
+          "N": 41
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00023",
+          "snr_db": 40,
+          "per": 3.0,
+          "S": 26,
+          "D": 0,
+          "I": 61,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00024",
+          "snr_db": 40,
+          "per": 2.75,
+          "S": 26,
+          "D": 0,
+          "I": 51,
+          "N": 28
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00025",
+          "snr_db": 40,
+          "per": 3.2692,
+          "S": 23,
+          "D": 0,
+          "I": 62,
+          "N": 26
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00026",
+          "snr_db": 40,
+          "per": 3.0,
+          "S": 41,
+          "D": 0,
+          "I": 91,
+          "N": 44
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00027",
+          "snr_db": 40,
+          "per": 2.6042,
+          "S": 43,
+          "D": 0,
+          "I": 82,
+          "N": 48
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00028",
+          "snr_db": 40,
+          "per": 3.3214,
+          "S": 24,
+          "D": 0,
+          "I": 69,
+          "N": 28
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00029",
+          "snr_db": 40,
+          "per": 3.2381,
+          "S": 19,
+          "D": 0,
+          "I": 49,
+          "N": 21
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00030",
+          "snr_db": 40,
+          "per": 3.625,
+          "S": 21,
+          "D": 0,
+          "I": 66,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00031",
+          "snr_db": 40,
+          "per": 3.069,
+          "S": 25,
+          "D": 0,
+          "I": 64,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00032",
+          "snr_db": 40,
+          "per": 3.25,
+          "S": 22,
+          "D": 0,
+          "I": 56,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00033",
+          "snr_db": 40,
+          "per": 3.1429,
+          "S": 19,
+          "D": 0,
+          "I": 47,
+          "N": 21
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00034",
+          "snr_db": 40,
+          "per": 2.9259,
+          "S": 25,
+          "D": 0,
+          "I": 54,
+          "N": 27
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00035",
+          "snr_db": 40,
+          "per": 3.4,
+          "S": 24,
+          "D": 0,
+          "I": 61,
+          "N": 25
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00036",
+          "snr_db": 40,
+          "per": 3.7857,
+          "S": 27,
+          "D": 0,
+          "I": 79,
+          "N": 28
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00037",
+          "snr_db": 40,
+          "per": 3.2444,
+          "S": 41,
+          "D": 0,
+          "I": 105,
+          "N": 45
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00038",
+          "snr_db": 40,
+          "per": 3.1842,
+          "S": 35,
+          "D": 0,
+          "I": 86,
+          "N": 38
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00039",
+          "snr_db": 40,
+          "per": 2.7273,
+          "S": 24,
+          "D": 0,
+          "I": 66,
+          "N": 33
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00040",
+          "snr_db": 40,
+          "per": 3.1739,
+          "S": 20,
+          "D": 0,
+          "I": 53,
+          "N": 23
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00041",
+          "snr_db": 40,
+          "per": 3.1957,
+          "S": 39,
+          "D": 0,
+          "I": 108,
+          "N": 46
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00042",
+          "snr_db": 40,
+          "per": 3.5517,
+          "S": 28,
+          "D": 0,
+          "I": 75,
+          "N": 29
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00043",
+          "snr_db": 40,
+          "per": 3.1224,
+          "S": 46,
+          "D": 0,
+          "I": 107,
+          "N": 49
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00044",
+          "snr_db": 40,
+          "per": 3.0833,
+          "S": 21,
+          "D": 0,
+          "I": 53,
+          "N": 24
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00045",
+          "snr_db": 40,
+          "per": 3.1667,
+          "S": 28,
+          "D": 0,
+          "I": 67,
+          "N": 30
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00046",
+          "snr_db": 40,
+          "per": 3.3548,
+          "S": 29,
+          "D": 0,
+          "I": 75,
+          "N": 31
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00047",
+          "snr_db": 40,
+          "per": 4.5,
+          "S": 13,
+          "D": 0,
+          "I": 50,
+          "N": 14
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00048",
+          "snr_db": 40,
+          "per": 3.32,
+          "S": 22,
+          "D": 0,
+          "I": 61,
+          "N": 25
+        },
+        {
+          "utt_id": "fr-fr_mls_fr-fr_00049",
+          "snr_db": 40,
+          "per": 3.6774,
+          "S": 31,
+          "D": 0,
+          "I": 83,
+          "N": 31
+        }
+      ]
+    }
+  }
+}

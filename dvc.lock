@@ -1,0 +1,384 @@
+schema: '2.0'
+stages:
+  prepare@de:
+    cmd: python src/prepare_manifest.py --lang de --params params.yaml
+    deps:
+    - path: data/raw/de
+      hash: md5
+      md5: 48c406116e7db6e822f467d29651dee0.dir
+      size: 23209943
+      nfiles: 51
+    - path: src/prepare_manifest.py
+      hash: md5
+      md5: f5d5ff9dd5b4708735542a416ff4e787
+      size: 7444
+    params:
+      params.yaml:
+        espeak_backend: espeak
+        manifest_dir: data/manifests
+        max_utterances: 50
+        raw_dir: data/raw
+        target_sr: 16000
+    outs:
+    - path: data/manifests/de/clean.jsonl
+      hash: md5
+      md5: 940c8b89cef0d669070474f844ac8740
+      size: 35920
+  prepare@fr-fr:
+    cmd: python src/prepare_manifest.py --lang fr-fr --params params.yaml
+    deps:
+    - path: data/raw/fr-fr
+      hash: md5
+      md5: 8c2538b01de7fa47b51c8b0815b14db1.dir
+      size: 24213217
+      nfiles: 51
+    - path: src/prepare_manifest.py
+      hash: md5
+      md5: f5d5ff9dd5b4708735542a416ff4e787
+      size: 7444
+    params:
+      params.yaml:
+        espeak_backend: espeak
+        manifest_dir: data/manifests
+        max_utterances: 50
+        raw_dir: data/raw
+        target_sr: 16000
+    outs:
+    - path: data/manifests/fr-fr/clean.jsonl
+      hash: md5
+      md5: c7a567c65d9bfe670b81a038c89c8eb8
+      size: 31785
+  add_noise@de:
+    cmd: python src/add_noise.py --lang de --params params.yaml
+    deps:
+    - path: data/manifests/de/clean.jsonl
+      hash: md5
+      md5: 940c8b89cef0d669070474f844ac8740
+      size: 35920
+    - path: src/add_noise.py
+      hash: md5
+      md5: 27b6b7de96f6b75e90f143a97f23bd24
+      size: 5957
+    params:
+      params.yaml:
+        manifest_dir: data/manifests
+        noise_seed: 42
+        noisy_dir: data/noisy
+        snr_levels:
+        - -5
+        - 0
+        - 5
+        - 10
+        - 15
+        - 20
+        - 25
+        - 30
+        - 40
+        - 
+    outs:
+    - path: data/manifests/de/snr+0.jsonl
+      hash: md5
+      md5: 6dfce10bfe24fb47846b817490bc73ee
+      size: 35920
+    - path: data/manifests/de/snr+10.jsonl
+      hash: md5
+      md5: 9549003ef35178dc78669f9e207cc169
+      size: 36020
+    - path: data/manifests/de/snr+15.jsonl
+      hash: md5
+      md5: 3609b00b002b170a237f676860941024
+      size: 36020
+    - path: data/manifests/de/snr+20.jsonl
+      hash: md5
+      md5: 05b9598f37408c2fba2f29c816757bbf
+      size: 36020
+    - path: data/manifests/de/snr+25.jsonl
+      hash: md5
+      md5: aae06b8836c1110a4e3beea3eb2943f5
+      size: 36020
+    - path: data/manifests/de/snr+30.jsonl
+      hash: md5
+      md5: 3f3b485d884d33bb67ce8c6b6604f700
+      size: 36020
+    - path: data/manifests/de/snr+40.jsonl
+      hash: md5
+      md5: 52782283756d9320276ddf3cd73cdbc0
+      size: 36020
+    - path: data/manifests/de/snr+5.jsonl
+      hash: md5
+      md5: 980ed3669be3014144fca51454c7f2e5
+      size: 35920
+    - path: data/manifests/de/snr-5.jsonl
+      hash: md5
+      md5: fe3748d2950753a084953e4c93dcf19f
+      size: 35970
+    - path: data/noisy/de
+      hash: md5
+      md5: 0f7bde2842804a73fe585983ff208995.dir
+      size: 208797084
+      nfiles: 450
+  add_noise@fr-fr:
+    cmd: python src/add_noise.py --lang fr-fr --params params.yaml
+    deps:
+    - path: data/manifests/fr-fr/clean.jsonl
+      hash: md5
+      md5: c7a567c65d9bfe670b81a038c89c8eb8
+      size: 31785
+    - path: src/add_noise.py
+      hash: md5
+      md5: 27b6b7de96f6b75e90f143a97f23bd24
+      size: 5957
+    params:
+      params.yaml:
+        manifest_dir: data/manifests
+        noise_seed: 42
+        noisy_dir: data/noisy
+        snr_levels:
+        - -5
+        - 0
+        - 5
+        - 10
+        - 15
+        - 20
+        - 25
+        - 30
+        - 40
+        - 
+    outs:
+    - path: data/manifests/fr-fr/snr+0.jsonl
+      hash: md5
+      md5: c83849ac926bf8bee102b40d896cd3f7
+      size: 31785
+    - path: data/manifests/fr-fr/snr+10.jsonl
+      hash: md5
+      md5: 6bc404a4833ce80b3d60470220323d42
+      size: 31885
+    - path: data/manifests/fr-fr/snr+15.jsonl
+      hash: md5
+      md5: ee5ae4117d789863a496fd10c03997fa
+      size: 31885
+    - path: data/manifests/fr-fr/snr+20.jsonl
+      hash: md5
+      md5: 0d5968a76e6bc287423fdf60eb3c1eac
+      size: 31885
+    - path: data/manifests/fr-fr/snr+25.jsonl
+      hash: md5
+      md5: 147d56933bec23eee6566d201369d1f2
+      size: 31885
+    - path: data/manifests/fr-fr/snr+30.jsonl
+      hash: md5
+      md5: 4dda8f5091cbfa6f7745ff09f72bcbbd
+      size: 31885
+    - path: data/manifests/fr-fr/snr+40.jsonl
+      hash: md5
+      md5: cceb6b9fca34c9e6624d0a114c4c5c89
+      size: 31885
+    - path: data/manifests/fr-fr/snr+5.jsonl
+      hash: md5
+      md5: ac53f2be94367a9307f0af8078a9991e
+      size: 31785
+    - path: data/manifests/fr-fr/snr-5.jsonl
+      hash: md5
+      md5: e315a15a73e449dc2ef0237010810479
+      size: 31835
+    - path: data/noisy/fr-fr
+      hash: md5
+      md5: 4ca99af05ba7806093767821e38037f3.dir
+      size: 217830726
+      nfiles: 450
+  predict@de:
+    cmd: python src/predict.py --lang de --params params.yaml
+    deps:
+    - path: data/manifests/de/clean.jsonl
+      hash: md5
+      md5: 940c8b89cef0d669070474f844ac8740
+      size: 35920
+    - path: data/noisy/de
+      hash: md5
+      md5: 0f7bde2842804a73fe585983ff208995.dir
+      size: 208797084
+      nfiles: 450
+    - path: src/predict.py
+      hash: md5
+      md5: f5360bdefd4f746a59fcab721b63ec30
+      size: 5507
+    params:
+      params.yaml:
+        manifest_dir: data/manifests
+        model_id: facebook/wav2vec2-lv-60-espeak-cv-ft
+        snr_levels:
+        - -5
+        - 0
+        - 5
+        - 10
+        - 15
+        - 20
+        - 25
+        - 30
+        - 40
+        - 
+        target_sr: 16000
+    outs:
+    - path: data/manifests/de/pred_clean.jsonl
+      hash: md5
+      md5: 68d97ea2563ba2d07991e03acb6e4e9a
+      size: 54678
+    - path: data/manifests/de/pred_snr+0.jsonl
+      hash: md5
+      md5: 72a7af7b48c5137765aa4b1290d291ce
+      size: 47936
+    - path: data/manifests/de/pred_snr+10.jsonl
+      hash: md5
+      md5: 74034f10b82cacd61bdc260b2073a6c4
+      size: 52364
+    - path: data/manifests/de/pred_snr+15.jsonl
+      hash: md5
+      md5: 2aefd2d3d11f70436a7a50066eb49c6b
+      size: 54081
+    - path: data/manifests/de/pred_snr+20.jsonl
+      hash: md5
+      md5: eed9fa1bd3a441ba1a7c4a78b3bd2fcf
+      size: 54522
+    - path: data/manifests/de/pred_snr+25.jsonl
+      hash: md5
+      md5: 36249110ce2c74fa4f2474cf96dfdced
+      size: 54701
+    - path: data/manifests/de/pred_snr+30.jsonl
+      hash: md5
+      md5: 58363776ffe5480b6625b1c451768ed5
+      size: 54834
+    - path: data/manifests/de/pred_snr+40.jsonl
+      hash: md5
+      md5: 4fdc4bf680d9fd81890acc6cd97442c3
+      size: 54828
+    - path: data/manifests/de/pred_snr+5.jsonl
+      hash: md5
+      md5: 2c76bb0418ddb6c5129f12bcc731b199
+      size: 50608
+    - path: data/manifests/de/pred_snr-5.jsonl
+      hash: md5
+      md5: e7c5a9032a3b22560afaf1dd0aab5a54
+      size: 42207
+  predict@fr-fr:
+    cmd: python src/predict.py --lang fr-fr --params params.yaml
+    deps:
+    - path: data/manifests/fr-fr/clean.jsonl
+      hash: md5
+      md5: c7a567c65d9bfe670b81a038c89c8eb8
+      size: 31785
+    - path: data/noisy/fr-fr
+      hash: md5
+      md5: 4ca99af05ba7806093767821e38037f3.dir
+      size: 217830726
+      nfiles: 450
+    - path: src/predict.py
+      hash: md5
+      md5: f5360bdefd4f746a59fcab721b63ec30
+      size: 5507
+    params:
+      params.yaml:
+        manifest_dir: data/manifests
+        model_id: facebook/wav2vec2-lv-60-espeak-cv-ft
+        snr_levels:
+        - -5
+        - 0
+        - 5
+        - 10
+        - 15
+        - 20
+        - 25
+        - 30
+        - 40
+        - 
+        target_sr: 16000
+    outs:
+    - path: data/manifests/fr-fr/pred_clean.jsonl
+      hash: md5
+      md5: 54bbfb194b177221d34c891fbabe34d5
+      size: 45000
+    - path: data/manifests/fr-fr/pred_snr+0.jsonl
+      hash: md5
+      md5: 67ee5a37330e96f2e46559ce766ab6a2
+      size: 42859
+    - path: data/manifests/fr-fr/pred_snr+10.jsonl
+      hash: md5
+      md5: 22fa31e2958092f8348e265560294543
+      size: 44062
+    - path: data/manifests/fr-fr/pred_snr+15.jsonl
+      hash: md5
+      md5: 30434b33c9596b1257b1eeefb462685f
+      size: 44842
+    - path: data/manifests/fr-fr/pred_snr+20.jsonl
+      hash: md5
+      md5: 429cc31aa4e52d85ad438789a87332bf
+      size: 45098
+    - path: data/manifests/fr-fr/pred_snr+25.jsonl
+      hash: md5
+      md5: c37b1b87872889d38d7a774610553b2a
+      size: 45140
+    - path: data/manifests/fr-fr/pred_snr+30.jsonl
+      hash: md5
+      md5: 95177362e0b1de66bb0e5a41236d6889
+      size: 45123
+    - path: data/manifests/fr-fr/pred_snr+40.jsonl
+      hash: md5
+      md5: 35ce8ecbd84e466c49d1e7c1fd7c2d07
+      size: 45161
+    - path: data/manifests/fr-fr/pred_snr+5.jsonl
+      hash: md5
+      md5: dbb2fad3c88849fafb5e1194b56e5aff
+      size: 43020
+    - path: data/manifests/fr-fr/pred_snr-5.jsonl
+      hash: md5
+      md5: 59f63926548df3b0bd85690e2857c539
+      size: 37653
+  evaluate:
+    cmd: python src/evaluate.py --params params.yaml
+    deps:
+    - path: src/evaluate.py
+      hash: md5
+      md5: 6407ffb5a5668001d90edfef016add18
+      size: 7558
+    params:
+      params.yaml:
+        languages:
+        - de
+        - fr-fr
+        manifest_dir: data/manifests
+        metrics_dir: metrics
+        snr_levels:
+        - -5
+        - 0
+        - 5
+        - 10
+        - 15
+        - 20
+        - 25
+        - 30
+        - 40
+        - 
+    outs:
+    - path: metrics/per_all.json
+      hash: md5
+      md5: dd9f79367ceeee33f95be0a3ffd6d5bf
+      size: 208681
+  plot:
+    cmd: python src/plot.py --params params.yaml
+    deps:
+    - path: metrics/per_all.json
+      hash: md5
+      md5: dd9f79367ceeee33f95be0a3ffd6d5bf
+      size: 208681
+    - path: src/plot.py
+      hash: md5
+      md5: 80c99afa508a5b444c1c19ada82452f7
+      size: 6155
+    params:
+      params.yaml:
+        figures_dir: figures
+        metrics_dir: metrics
+    outs:
+    - path: figures/per_vs_snr_all.png
+      hash: md5
+      md5: 0964a013af085bf370294a9b598c5744
+      size: 86612

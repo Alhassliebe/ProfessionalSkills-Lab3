@@ -1,0 +1,119 @@
+# ─── DVC Pipeline ─────────────────────────────────────────────────────────────
+# Each stage is declared with deps, params, outs, and metrics.
+# Run with: dvc repro
+#
+# To add a new language:
+#   1. Add it to params.yaml → languages list
+#   2. Place audio + transcripts in data/raw/{lang}/
+#   3. Run `dvc repro` — only new stages are executed.
+
+stages:
+
+  # ── Stage 1: Build clean manifest with phoneme references ──────────────────
+  prepare:
+    foreach: ${languages}
+    do:
+      cmd: python src/prepare_manifest.py --lang ${item} --params params.yaml
+      deps:
+        - src/prepare_manifest.py
+        - data/raw/${item}
+      params:
+        - params.yaml:
+            - target_sr
+            - espeak_backend
+            - max_utterances
+            - raw_dir
+            - manifest_dir
+      outs:
+        - data/manifests/${item}/clean.jsonl
+
+  # ── Stage 2: Generate noisy WAVs at all SNR levels ─────────────────────────
+  add_noise:
+    foreach: ${languages}
+    do:
+      cmd: python src/add_noise.py --lang ${item} --params params.yaml
+      deps:
+        - src/add_noise.py
+        - data/manifests/${item}/clean.jsonl
+      params:
+        - params.yaml:
+            - snr_levels
+            - noise_seed
+            - manifest_dir
+            - noisy_dir
+      outs:
+        - data/noisy/${item}
+        - data/manifests/${item}/snr+5.jsonl:
+            cache: false
+        - data/manifests/${item}/snr+10.jsonl:
+            cache: false
+        - data/manifests/${item}/snr+15.jsonl:
+            cache: false
+        - data/manifests/${item}/snr+20.jsonl:
+            cache: false
+        - data/manifests/${item}/snr+25.jsonl:
+            cache: false
+        - data/manifests/${item}/snr+30.jsonl:
+            cache: false
+        - data/manifests/${item}/snr+40.jsonl:
+            cache: false
+        - data/manifests/${item}/snr-5.jsonl:
+            cache: false
+        - data/manifests/${item}/snr+0.jsonl:
+            cache: false
+
+  # ── Stage 3: Run wav2vec2 phoneme recognition ──────────────────────────────
+  predict:
+    foreach: ${languages}
+    do:
+      cmd: python src/predict.py --lang ${item} --params params.yaml
+      deps:
+        - src/predict.py
+        - data/manifests/${item}/clean.jsonl
+        - data/noisy/${item}
+      params:
+        - params.yaml:
+            - model_id
+            - target_sr
+            - snr_levels
+            - manifest_dir
+      outs:
+        - data/manifests/${item}/pred_clean.jsonl
+        - data/manifests/${item}/pred_snr-5.jsonl
+        - data/manifests/${item}/pred_snr+0.jsonl
+        - data/manifests/${item}/pred_snr+5.jsonl
+        - data/manifests/${item}/pred_snr+10.jsonl
+        - data/manifests/${item}/pred_snr+15.jsonl
+        - data/manifests/${item}/pred_snr+20.jsonl
+        - data/manifests/${item}/pred_snr+25.jsonl
+        - data/manifests/${item}/pred_snr+30.jsonl
+        - data/manifests/${item}/pred_snr+40.jsonl
+
+  # ── Stage 4: Compute PER metrics ───────────────────────────────────────────
+  evaluate:
+    cmd: python src/evaluate.py --params params.yaml
+    deps:
+      - src/evaluate.py
+    params:
+      - params.yaml:
+          - languages
+          - snr_levels
+          - manifest_dir
+          - metrics_dir
+    metrics:
+      - metrics/per_all.json:
+          cache: false
+
+  # ── Stage 5: Plot PER vs SNR ────────────────────────────────────────────────
+  plot:
+    cmd: python src/plot.py --params params.yaml
+    deps:
+      - src/plot.py
+      - metrics/per_all.json
+    params:
+      - params.yaml:
+          - figures_dir
+          - metrics_dir
+    plots:
+      - figures/per_vs_snr_all.png:
+          cache: false
