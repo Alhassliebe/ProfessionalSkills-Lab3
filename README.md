@@ -1,7 +1,14 @@
 # DVC Pipeline — Phoneme ASR Robustness to Noise
 
-A fully reproducible DVC pipeline that measures how well a pre-trained phoneme
-recogniser degrades under additive white Gaussian noise across multiple languages
+A fully reproducible DVC pipeline that measures how a pre-trained phoneme recogniser
+(`facebook/wav2vec2-lv-60-espeak-cv-ft`) degrades under additive white Gaussian noise,
+across languages (German and French so far) and 10 noise levels from -5 dB SNR to clean audio.
+Phoneme references come from espeak-ng via `phonemizer`; the metric is phoneme error rate (PER).
+
+Lab for the NLP Practicum, Université Paris Cité, February 2026. Full write-up: [`pipeline_report.pdf`](pipeline_report.pdf).
+
+Design choices worth noting: noise generation is a pure function with a deterministic per-utterance seed,
+manifests are written atomically, and adding a language is a one-line change in `params.yaml`.
 
 ---
 
@@ -14,8 +21,7 @@ asr_pipeline/
 │   ├── add_noise.py          # Stage 2 – add Gaussian noise at multiple SNRs
 │   ├── predict.py            # Stage 3 – wav2vec2 phoneme inference
 │   ├── evaluate.py           # Stage 4 – compute PER
-│   └── plot.py               # Stage 5 – PER vs SNR figures
-├── tests/
+│   ├── plot.py               # Stage 5 – PER vs SNR figures
 │   └── test_pipeline.py      # Unit tests (pytest)
 ├── data/
 │   └── raw/                  
@@ -91,5 +97,5 @@ dvc metrics show
 ## Running Tests
 
 ```bash
-pytest tests/ -v
+pytest src/test_pipeline.py -v
 ```
